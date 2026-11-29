@@ -668,6 +668,70 @@ def product_page(p):
 </html>"""
     return html
 
+def _price_bounds(text):
+    """(low, high) from a catalogue price range such as '$0.28 - $0.42 /pc'.
+
+    Raises rather than guessing: a price string that does not fit the catalogue
+    format means the copy would be built on a wrong number, so generation stops.
+    """
+    low_s, high_s = text.split("/")[0].split("-")
+    return (float(low_s.replace("$", "").replace(",", "").strip()),
+            float(high_s.replace("$", "").replace(",", "").strip()))
+
+
+def _moq_value(text):
+    """Integer MOQ from a catalogue entry such as 'MOQ 1 pc' or 'MOQ 100 pcs'."""
+    return int(text.split()[1].replace(",", ""))
+
+
+def category_geo(cid):
+    """Definition sentence, Q&A pairs and FAQPage block for one category page.
+
+    Every figure is counted from the products that belong to this category, so the
+    copy cannot drift from the catalogue: SKU count, the cheapest and dearest
+    published price, the MOQ floor and ceiling, how many SKUs open at MOQ 1, and how
+    many stay under $5 at the top of their range. Nothing about stock, certification,
+    lead time or quality is asserted - none of that is in the data.
+    """
+    c = next(x for x in CATEGORIES if x["id"] == cid)
+    items = [p for p in PRODUCTS if p["cat"] == cid]
+    n = len(items)
+    bounds = [_price_bounds(p["price"]) for p in items]
+    moqs = [_moq_value(p["moq"]) for p in items]
+    lo, hi = min(b[0] for b in bounds), max(b[1] for b in bounds)
+    m_lo, m_hi = min(moqs), max(moqs)
+    at_one = sum(1 for m in moqs if m == 1)
+    under_five = sum(1 for b in bounds if b[1] < 5)
+
+    definition = (
+        f"{SITE['brand']} lists {n} {c['name']} SKUs, priced from ${lo:,.2f} to "
+        f"${hi:,.2f} per unit with minimum order quantities from {m_lo} to {m_hi}."
+    )
+    price_answer = f"Published prices run from ${lo:,.2f} to ${hi:,.2f} per unit."
+    if under_five:
+        price_answer += (f" {under_five} of the {n} SKUs stay below $5 at the top of "
+                         "their range.")
+    pairs = [
+        (f"How many {c['name']} SKUs does {SITE['brand']} list?",
+         f"{n} {c['name']} SKUs are listed out of {len(PRODUCTS)} products in the "
+         "catalogue, each with its own specification table, price range and MOQ."),
+        (f"What is the price range for {c['name'].lower()}?",
+         price_answer),
+        (f"What is the minimum order quantity for {c['name'].lower()}?",
+         f"MOQ 1 applies to {at_one} of the {n} SKUs; the highest MOQ in this "
+         f"category is {m_hi}."),
+    ]
+    schema = json.dumps({
+        "@context": "https://schema.org", "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": q,
+             "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in pairs
+        ],
+    }, ensure_ascii=False, separators=(",", ":"))
+    return definition, pairs, f'<script type="application/ld+json">{schema}</script>\n'
+
+
 def category_html(cid):
     c = next(c for c in CATEGORIES if c["id"] == cid)
     items = [p for p in PRODUCTS if p["cat"] == cid]
@@ -682,14 +746,22 @@ def category_html(cid):
         "@context": "https://schema.org", "@type": "CollectionPage",
         "name": title, "description": desc, "url": canonical,
     }, ensure_ascii=False, separators=(",", ":"))
+    definition, pairs, faq_schema = category_geo(cid)
+    qa = "".join(f'<div class="qa"><h3>{esc(q)}</h3><p>{esc(a)}</p></div>'
+                 for q, a in pairs)
     html = head(title, desc, canonical, URL + "images/" + items[0]['slug'] + ".jpg")
     html += f"""<script type="application/ld+json">{jsonld}</script>
-<body>
+{faq_schema}<body>
 {nav(cid)}
 <div class="wrap crumb"><a href="/">Home</a> &rsaquo; {c['name']}</div>
 <section style="padding-top:36px"><div class="wrap">
-<div class="sec-head"><div><h1 style="font-size:clamp(1.6rem,2.8vw,2.3rem)">{c['name']}</h1><p>{len(items)} factory-direct lines. Pricing on every card is a factory-direct range - request a quote for volume tiers, packing and lead time.</p></div><a class="view" href="/#quote">Request a quote &rarr;</a></div>
+<div class="sec-head"><div><h1 style="font-size:clamp(1.6rem,2.8vw,2.3rem)">{c['name']}</h1><p>Pricing on every card is a factory-direct range - request a quote for volume tiers, packing and lead time.</p></div><a class="view" href="/#quote">Request a quote &rarr;</a></div>
+<p style="color:var(--t2);max-width:70ch;margin:14px 0 30px">{esc(definition)}</p>
 <div class="grid">{cards}</div>
+</div></section>
+<section class="faqsec"><div class="wrap">
+<div class="sec-head"><div><h2>{c['name']} sourcing questions</h2><p>Answers counted from this category's own catalogue entries.</p></div></div>
+<div class="faq">{qa}</div>
 </div></section>
 <section id="contact" class="band"><div class="wrap">
 <h2>Need bulk pricing for {c['name'].lower()}?</h2>
