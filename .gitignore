@@ -23,3 +23,4 @@ _tmp_imgs/
 
 # local backups from the daily-ops scripts
 *.bak
+_tmp_*.ps1
