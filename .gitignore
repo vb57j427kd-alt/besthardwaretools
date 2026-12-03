@@ -1,4 +1,4 @@
-﻿__pycache__/
+__pycache__/
 *.pyc
 
 # Raw pre-processing image downloads must never be published:
@@ -24,3 +24,5 @@ _tmp_imgs/
 # local backups from the daily-ops scripts
 *.bak
 _tmp_*.ps1
+_slugs_all_*.txt
+_slugs_*.txt
