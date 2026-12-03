@@ -144,7 +144,7 @@ PRODUCTS = [
             "Keeping four casters per cart as a matched set means a replacement rolls at the same height, so the cart does not rock after one wheel is changed",
             "On a sloped loading bay the brake keeps a loaded cart still while goods are moved across it, so no chock is needed under a wheel",
         ],
-        "related": ["stainless-steel-soft-close-hinge", "black-aluminum-cabinet-handle", "air-impact-wrench"],
+        "related": ["pneumatic-tire-swivel-caster", "black-aluminum-cabinet-handle", "air-impact-wrench"],
     },
     {
         "slug": "72-tooth-ratchet-wrench-set",
@@ -454,7 +454,7 @@ PRODUCTS = [
             "Exhibition stand builders can pin trim and beading to a shell scheme, so a stand is finished inside its build window",
             "Window and door makers can pin glazing beads and architrave stops at the bench, so a unit leaves the shop with its trim already fixed",
         ],
-        "related": ["t50-pneumatic-straight-nail-gun", "hvlp-gravity-spray-gun", "mini-steel-nail-gun-kit"],
+        "related": ["t50-pneumatic-straight-nail-gun", "pneumatic-pin-nailer", "mini-steel-nail-gun-kit"],
     },
     {
         "slug": "hvlp-gravity-spray-gun",
@@ -851,7 +851,7 @@ PRODUCTS = [
             "Cooling fins and an aluminum body suit a pit where the tool runs hot and continuous, so maintenance windows are not lost to a cooldown",
             "Excavator track bolts and crusher liner bolts suit the 1 inch drive, so a plant fitter changes either without a further gun",
         ],
-        "related": ["air-impact-wrench", "brushless-impact-wrench", "pneumatic-air-nailer"],
+        "related": ["g10-pneumatic-air-pick", "brushless-impact-wrench", "pneumatic-air-nailer"],
     },
     {
         "slug": "aluminum-siphon-spray-gun",
@@ -1517,7 +1517,7 @@ PRODUCTS = [
             "A boat or caravan fitter can cut plywood panels in place inside a confined interior without a lead",
             "A plumber fitting a new trap can cut a relief opening in a cabinet back once the carcass is fixed, where a handsaw has no room to swing",
         ],
-        "related": ["5-inch-brushless-circular-saw-kit", "21v-cordless-oscillating-multi-tool", "brushless-cordless-angle-grinder"],
+        "related": ["cordless-brushless-hedge-trimmer-24v", "21v-cordless-oscillating-multi-tool", "brushless-cordless-angle-grinder"],
     },
     {
         "slug": "dual-temperature-heat-gun-110v",
@@ -1627,7 +1627,7 @@ PRODUCTS = [
             "The hook in the kit lets the driver hang beside the bench, so the air line stays clear of the panel being assembled",
             "A hire counter can loan the driver as a complete kit, so the bit and connector go out and come back with the tool",
         ],
-        "related": ["air-impact-wrench", "high-pressure-air-blow-gun", "pneumatic-air-nailer"],
+        "related": ["air-impact-wrench", "pistol-air-screwdriver-yc-305p1", "pneumatic-air-nailer"],
     },
     {
         "slug": "5-inch-air-polisher",
@@ -2414,7 +2414,7 @@ PRODUCTS = [
             "Fitting the hinge before the glass goes in lets a glazier reach the screws from the frame side without working around the pane",
             "Boat and caravan builders can use the same hinge on locker hatches and small access doors, where a compact pivot tucks into a lining and the stainless shrugs off damp air",
         ],
-        "related": ["360-degree-pivot-door-hinge", "loose-pin-door-hinge", "stainless-steel-soft-close-hinge"],
+        "related": ["360-degree-pivot-door-hinge", "loose-pin-door-hinge", "stainless-window-friction-stay-10-inch"],
     },
     {
         "slug": "gold-long-aluminum-cabinet-pull",
@@ -3240,7 +3240,7 @@ PRODUCTS = [
             "Parcel and courier depot staff can break down returns cartons at the counter, where a fresh segment keeps the tape from dragging",
             "Insulation fitters can score foil-faced board down a stud line, where the rigid metal body stays straight through a long run of cuts",
         ],
-        "related": ["heavy-duty-tape-measure-5m", "magnetic-aluminum-level", "diagonal-cutting-pliers"],
+        "related": ["heavy-duty-tape-measure-5m", "magnetic-aluminum-level", "electric-hot-knife-foam-cutter"],
     },
     {
         "slug": "mini-bolt-cutter-8inch",
@@ -3342,7 +3342,7 @@ PRODUCTS = [
             "Salvage crews stripping a timber frame can cut joists and studs in place, where a circular saw cannot reach between members",
             "Work can start on a floor where the sockets are already isolated for other trades, so a strip-out is not held up waiting for a temporary supply",
         ],
-        "related": ["mini-cordless-chainsaw", "5-inch-brushless-circular-saw-kit", "brushless-cordless-jigsaw"],
+        "related": ["mini-cordless-chainsaw", "electric-reciprocating-sabre-saw-2500w", "brushless-cordless-jigsaw"],
     },
     {
         "slug": "magnetic-cob-work-light",
@@ -3898,7 +3898,7 @@ PRODUCTS = [
             "Wiping each bit after use and closing the case keeps abrasive dust out of the sockets, which is what dulls tips between jobs",
             "Facilities crews meet tamper-resistant screws on signage, riser doors and cubicle panels, and the case carries the matching bits so a small repair does not turn into a drill-out",
         ],
-        "related": ["43pc-magnetic-screwdriver-set", "magnetic-screwdriver-set", "ratcheting-combination-wrench-10mm"],
+        "related": ["43pc-magnetic-screwdriver-set", "folding-multi-tool-plier", "ratcheting-combination-wrench-10mm"],
     },
     {
         "slug": "5-inch-curved-needle-nose-pliers",
@@ -4197,7 +4197,7 @@ PRODUCTS = [
             "Bearing rollers let a heavy leaf be pushed open with one hand from the edge, which suits a partition that staff move several times a day",
             "All the weight of the leaf hangs from the track, so the header fixing has to be sound before the hanger goes up, with a timber or steel member behind any plasterboard",
         ],
-        "related": ["360-degree-pivot-door-hinge", "no-drill-magnetic-door-stop", "heavy-duty-swivel-caster"],
+        "related": ["360-degree-pivot-door-hinge", "no-drill-magnetic-door-stop", "heavy-duty-sliding-door-track-600kg"],
     },
     {
         "slug": "industrial-lockable-equipment-slide",
@@ -4917,7 +4917,7 @@ PRODUCTS = [
             "Hardened teeth hold their edge across a full season of branch work, so a maintenance kit is not re-sharpened or replaced mid-contract",
             "Long strokes use more of the tooth line than short ones, and letting the blade run back free stops wet sawdust packing the kerf",
         ],
-        "related": ["bakelite-grip-claw-hammer", "heavy-duty-utility-knife", "industrial-lineman-pliers"],
+        "related": ["bakelite-grip-claw-hammer", "heavy-duty-utility-knife", "sk5-bypass-pruning-shears"],
     },
     {
         "slug": "diamond-file-set-10-pcs",
@@ -5430,7 +5430,7 @@ PRODUCTS = [
             "The inlet filter keeps line debris out of the motor, which matters on a saw fed from a shared shop compressor",
             "Drilling a starter hole at each corner lets the blade turn without binding on thin panel steel",
         ],
-        "related": ["pneumatic-reciprocating-file-machine", "pneumatic-metal-shear", "4-inch-pneumatic-angle-grinder"],
+        "related": ["pneumatic-reciprocating-file-machine", "pneumatic-metal-shear", "air-scribe-engraving-pen"],
     },
     {
         "slug": "stainless-360-pivot-hinge",
@@ -5588,7 +5588,7 @@ PRODUCTS = [
             "A drop of oil at the pivot after wet site work keeps the joint free of stiffness and grit",
             "Machine assemblers can pull a spring clip back over a shaft and cut the retaining wire in one pass",
         ],
-        "related": ["9-inch-chrome-vanadium-combination-pliers", "industrial-water-pump-pliers", "5-inch-curved-needle-nose-pliers"],
+        "related": ["end-cutting-pincer-6-inch", "industrial-water-pump-pliers", "5-inch-curved-needle-nose-pliers"],
     },
     {
         "slug": "6-inch-crv-combination-pliers-160mm",
@@ -6251,7 +6251,7 @@ PRODUCTS = [
             "Clipping spare clamps along a bench rail keeps them within reach when a glue-up needs a few more",
             "Picture framers and model makers can hold a mitre closed on a small frame while the glue tacks off",
         ],
-        "related": ["solid-rubber-mallet-non-bounce", "crv-woodworking-chisel-set", "curved-jaw-locking-pliers-10-inch"],
+        "related": ["deep-throat-g-clamp", "metal-spring-clamp-set", "curved-jaw-locking-pliers-10-inch"],
     },
     {
         "slug": "06-heavy-duty-quick-f-clamp",
@@ -6317,7 +6317,7 @@ PRODUCTS = [
             "Giving the gun a few minutes to reach temperature before the first trigger pull keeps the bead flowing evenly",
             "Packaging and display shops can bond a foam insert to a board with the lower setting, keeping the foam from collapsing",
         ],
-        "related": ["dual-temperature-heat-gun-110v", "precision-electric-screwdriver-pen", "mini-cordless-screwdriver-set"],
+        "related": ["portable-edge-banding-machine", "precision-electric-screwdriver-pen", "mini-cordless-screwdriver-set"],
     },
     {
         "slug": "08-cordless-staple-nail-gun",
@@ -6994,7 +6994,7 @@ PRODUCTS = [
             "Empty the fabric bag before it packs tight, otherwise suction drops and debris is only pushed around the bench",
             "Reversing to blow first loosens compacted debris in a recess, then the vacuum lifts it clear before the housing is opened",
         ],
-        "related": ["high-pressure-air-blow-gun", "pneumatic-sandblaster-gun", "pencil-air-micro-grinder-kit"],
+        "related": ["air-blow-vacuum-dust-gun", "pneumatic-sandblaster-gun", "pencil-air-micro-grinder-kit"],
     },
     {
         "slug": "pencil-air-micro-grinder-kit",
@@ -7117,7 +7117,7 @@ PRODUCTS = [
             "Sign installers can splice two frame battens into one straight run behind a fascia, adjusting the joint after the panels hang",
             "Let the slotted holes absorb seasonal movement in a long board run, then nip the nuts only once both parts sit flush and level",
         ],
-        "related": ["adjustable-l-bracket-58mm", "stainless-corner-brace-40mm", "no-drill-heavy-duty-shelf-bracket"],
+        "related": ["matte-black-double-towel-bar", "stainless-corner-brace-40mm", "no-drill-heavy-duty-shelf-bracket"],
     },
     {
         "slug": "stainless-feeler-gauge-set",
@@ -7274,7 +7274,7 @@ PRODUCTS = [
             "Because the cut runs continuously, a long straight pass along duct or cladding comes off in one go rather than a series of snip bites, so the edge stays fair",
             "Set the drill to its slowest clutch-free speed and start the cut from a drilled corner, so the wheel is not shocked on entry",
         ],
-        "related": ["industrial-sheet-metal-scissors", "pneumatic-metal-shear", "brushless-cordless-drill"],
+        "related": ["industrial-sheet-metal-scissors", "pneumatic-metal-shear", "cordless-metal-shear"],
     },
     {
         "slug": "pq2-large-capacity-spray-gun",
@@ -7617,7 +7617,7 @@ PRODUCTS = [
             "Van-based detailers can bolt the bracket to a racking upright, so air is on hand at the vehicle",
             "In a spray booth the reel is best mounted outside the enclosure, so overspray does not settle on the hose",
         ],
-        "related": ["high-pressure-air-blow-gun", "5-inch-air-polisher", "air-die-grinder-6mm"],
+        "related": ["hose-clamp-304-6-12mm", "5-inch-air-polisher", "air-die-grinder-6mm"],
     },
     {
         "slug": "silicone-door-bumper-pads",
@@ -7711,7 +7711,7 @@ PRODUCTS = [
             "Shopfitters can raise a unit clear of a skirting or a cable run, so the cabinet does not have to be notched",
             "With a worktop fixed, the thread still allows a corner to be brought up a turn at a time without lifting the unit",
         ],
-        "related": ["tpe-furniture-leg-protectors", "stainless-steel-soft-close-hinge", "folding-cabinet-door-lift-strut"],
+        "related": ["tpe-furniture-leg-protectors", "abs-cabinet-leveling-foot", "folding-cabinet-door-lift-strut"],
     },
     {
         "slug": "putty-knife-wooden-handle-3-inch",
@@ -7774,7 +7774,7 @@ PRODUCTS = [
             "A reading can be checked against a tape on the first job, so a site confirms the meter agrees before relying on it",
             "A second reading taken from the opposite wall catches a room that is out of square before units are ordered",
         ],
-        "related": ["heavy-duty-tape-measure-5m", "putty-knife-wooden-handle-3-inch", "cordless-mini-rotary-tool"],
+        "related": ["digital-multimeter-xl830l", "putty-knife-wooden-handle-3-inch", "cordless-mini-rotary-tool"],
     },
     {
         "slug": "portable-belt-sander-810w",
@@ -8140,7 +8140,7 @@ PRODUCTS = [
             "The self-priming filter on the 5 m inlet hose keeps grit out of the pump when water is drawn from a bucket or water butt",
             "Cyclists can rinse a drivetrain from a bottle after a ride, so grit does not go back into the chain",
         ],
-        "related": ["cordless-tire-inflator", "cordless-brushless-leaf-blower", "cordless-mini-rotary-tool"],
+        "related": ["cordless-tire-inflator", "cordless-brushless-leaf-blower", "electric-high-pressure-washer-220v"],
     },
     {
         "slug": "12v-electric-oil-transfer-pump",
@@ -8200,7 +8200,7 @@ PRODUCTS = [
             "The 5 to 1 air ratio raises oil pressure at the hose end, so a drum standing on the floor still reaches a high-level fill point",
             "A service van can carry the pump to a customer's drum, so a machine is filled from the barrel rather than from cans",
         ],
-        "related": ["oil-free-air-compressor-50l", "pneumatic-solenoid-valve-4v210-08", "12v-electric-oil-transfer-pump"],
+        "related": ["oil-free-air-compressor-50l", "drum-mixer-120l", "12v-electric-oil-transfer-pump"],
     },
     {
         "slug": "pneumatic-air-hoist-2t",
@@ -8350,7 +8350,7 @@ PRODUCTS = [
             "At 4 kg it can be carried out to a site bench, bolted down for the day and taken back to the van",
             "A bracket can be held square and tacked on the bench, with the swivel base bringing the joint round to the welder",
         ],
-        "related": ["06-heavy-duty-quick-f-clamp", "05-a-type-woodworking-clamp", "rotating-table-vise-80mm"],
+        "related": ["06-heavy-duty-quick-f-clamp", "swivel-table-vise-60mm", "rotating-table-vise-80mm"],
     },
     {
         "slug": "rotating-table-vise-80mm",
@@ -8470,7 +8470,7 @@ PRODUCTS = [
             "A worn wheel is swapped on its own, so the motor and frame are not scrapped with it",
             "Sharpening services can take in garden shears and loppers between jobs instead of turning the work away",
         ],
-        "related": ["6-inch-bench-grinder-370w", "diamond-file-set-10-pcs", "electric-knife-sharpener-usb"],
+        "related": ["6-inch-bench-grinder-370w", "handheld-electric-rust-remover", "electric-knife-sharpener-usb"],
     },
     {
         "slug": "oil-free-air-compressor-50l",
@@ -8654,7 +8654,7 @@ PRODUCTS = [
             "A 1.10 mm blade slips behind a dried bead without lifting the filler around it",
             "Body shops can draw filler into a dent before sanding, where the blade follows the panel curve",
         ],
-        "related": ["putty-knife-wooden-handle-3-inch", "large-curved-scraper-knife", "hex-nail-puller-pry-bar"],
+        "related": ["trapezoid-utility-knife-blades-10-pack", "large-curved-scraper-knife", "hex-nail-puller-pry-bar"],
     },
     {
         "slug": "large-curved-scraper-knife",
@@ -8932,7 +8932,7 @@ PRODUCTS = [
             "The four-hole plate matches common deck layouts, so a worn caster is swapped without redrilling",
             "Foundries and machine shops can keep rigid casters on hand for trolleys that run a fixed load down a straight aisle",
         ],
-        "related": ["heavy-duty-swivel-caster", "machine-leveling-caster-gd40", "3-inch-nylon-swivel-caster"],
+        "related": ["low-profile-swivel-caster-3-inch", "machine-leveling-caster-gd40", "3-inch-nylon-swivel-caster"],
     },
     {
         "slug": "12pc-socket-ratchet-set-crv",
@@ -8963,7 +8963,7 @@ PRODUCTS = [
             "The 6 inch extension bar in the set reaches a fastener set back inside a housing or behind a bracket, where a socket on the ratchet alone will not seat",
             "Shallow sockets reach a nut sitting proud of a bracket, where a deep socket will not clear",
         ],
-        "related": ["1-2-inch-socket-set", "15pc-swivel-ratchet-wrench-set", "72-tooth-ratchet-wrench-set"],
+        "related": ["1-2-inch-socket-set", "15pc-swivel-ratchet-wrench-set", "t-handle-socket-wrench-set"],
     },
     {
         "slug": "14pc-combination-wrench-set-8-24mm",
@@ -9025,7 +9025,7 @@ PRODUCTS = [
             "The ring heads can be pulled as well as pushed, so a nut can be worked from the side where the handle has no room to swing forward",
             "The ring heads reach a nut set deep behind a pipe, where a standard combination wrench cannot swing",
         ],
-        "related": ["15pc-swivel-ratchet-wrench-set", "7-in-1-double-ended-ratchet-wrench", "72-tooth-ratchet-wrench-set"],
+        "related": ["15pc-swivel-ratchet-wrench-set", "7-in-1-double-ended-ratchet-wrench", "hickory-handle-hatchet"],
     },
     {
         "slug": "980nm-high-torque-impact-wrench-kit",
@@ -9117,7 +9117,7 @@ PRODUCTS = [
             "A depot issues the same wrench across shifts, so a relief operator picks up a familiar tool",
             "Truck and bus depots can undo a commercial wheel nut at the pit, where an electric gun would need a lead across the floor",
         ],
-        "related": ["mining-air-impact-wrench", "air-impact-wrench", "1-inch-heavy-duty-air-impact-wrench"],
+        "related": ["mining-air-impact-wrench", "d4-pneumatic-tamper", "1-inch-heavy-duty-air-impact-wrench"],
     },
     {
         "slug": "mini-spot-repair-spray-gun",
@@ -9179,7 +9179,7 @@ PRODUCTS = [
             "At 148 mm the pull gives a full four-finger grip without overhanging a narrow stile, so it clears the edge trim as the panel runs past",
             "Shopfitters can standardise on one pull for sliding fronts and hinged doors, so a fit-out order carries a single reference",
         ],
-        "related": ["matte-black-thumb-print-pull", "self-adhesive-black-cabinet-pull", "square-black-aluminum-cabinet-handle"],
+        "related": ["matte-black-thumb-print-pull", "self-adhesive-black-cabinet-pull", "aluminium-barn-door-pull"],
     },
     {
         "slug": "glass-tile-vacuum-suction-lifter",
@@ -9269,7 +9269,7 @@ PRODUCTS = [
             "Moulded grips keep the hand off the bristles when a brush is worked into a corner",
             "A welding bench keeps the three grades apart, so a stainless weld is not brushed over with the steel grade",
         ],
-        "related": ["putty-knife-wooden-handle-3-inch", "hex-nail-puller-pry-bar", "6-inch-crv-combination-pliers-160mm"],
+        "related": ["wool-paint-brush-2-inch", "hex-nail-puller-pry-bar", "6-inch-crv-combination-pliers-160mm"],
     },
     {
         "slug": "through-tang-impact-screwdriver-set",
@@ -9419,7 +9419,7 @@ PRODUCTS = [
             "An 8 mm tube on one end and a 1/4 inch port on the other join a tool to a standard line",
             "A machine builder can specify the same straight fitting across a frame so one spare covers every drop",
         ],
-        "related": ["pneumatic-air-pressure-regulator", "pneumatic-turbine-vibrator-gt10", "pneumatic-fitting-kit-128-piece"],
+        "related": ["pneumatic-push-in-fitting-kit-80pc", "pneumatic-turbine-vibrator-gt10", "pneumatic-fitting-kit-128-piece"],
     },
     {
         "slug": "air-filter-regulator-lubricator-afc2000",
@@ -9510,7 +9510,7 @@ PRODUCTS = [
             "M10 bolts on 60 mm centres take a standard spanner, so a run is clamped with tools already on the van",
             "A plant room can carry a run of pipe on a steel beam without welding brackets, since the base plate bolts flat to the structure",
         ],
-        "related": ["adjustable-l-bracket-58mm", "stainless-straight-connector-plate", "stainless-cabinet-vent-hole-cover"],
+        "related": ["ppr-pipe-fusion-welder", "stainless-straight-connector-plate", "stainless-cabinet-vent-hole-cover"],
     },
     {
         "slug": "office-chair-swivel-caster-2-5-inch",
@@ -10081,7 +10081,7 @@ PRODUCTS = [
             "The catch sits inside the cabinet, so a repair does not change the face of the door",
             "With no spring to weaken, a catch on a busy kitchen door still pulls the same after years of daily use",
         ],
-        "related": ["cabinet-push-latch", "magnetic-glass-door-catch", "silicone-door-bumper-pads"],
+        "related": ["cabinet-push-latch", "push-to-open-magnetic-catch", "silicone-door-bumper-pads"],
     },
     {
         "slug": "adjustable-glass-shelf-clamp",
@@ -10430,7 +10430,7 @@ PRODUCTS = [
             "Seven positions with an upper and lower arm each give fourteen hanging points on one rail, enough for a family hallway or a staff cloakroom",
             "A guest house can hang one rail per room and re-order the same length later, so a replacement matches the wall without a fresh fixing pattern",
         ],
-        "related": ["stainless-steel-adhesive-hook-rack", "over-door-hook-rack-8-hooks", "stainless-steel-adhesive-hook"],
+        "related": ["stainless-steel-adhesive-hook-rack", "over-door-hook-rack-8-hooks", "aluminium-clip-on-skirting-board-60mm"],
     },
     {
         "slug": "flat-masonry-chisel-150mm",
@@ -10518,7 +10518,7 @@ PRODUCTS = [
             "The 15 x 5.5 x 5.5 cm head follows a chisel into a chase without fouling the brick on either side of the cut",
             "The long shaft keeps the operator clear of a wall that is coming down, so the fall lands away from the hands",
         ],
-        "related": ["solid-rubber-mallet-non-bounce", "heavy-duty-lifting-pry-bar", "industrial-bench-vise-3-inch"],
+        "related": ["silicone-glass-squeegee-23cm", "heavy-duty-lifting-pry-bar", "industrial-bench-vise-3-inch"],
     },
     {
         "slug": "drywall-sander-telescopic",
@@ -10836,7 +10836,7 @@ PRODUCTS = [
             "The die set in the case covers every lug size on a job, so no second kit is needed",
             "Two 4.0 Ah packs mean one charges while the other crimps, so a cable pull is not held up by a flat battery",
         ],
-        "related": ["pneumatic-terminal-crimping-pliers", "pneumatic-wire-shear-s110", "stainless-multi-purpose-wire-stripper"],
+        "related": ["pneumatic-terminal-crimping-pliers", "pneumatic-wire-shear-s110", "cordless-hydraulic-crimper-es300"],
     },
     {
         "slug": "concrete-floor-grinder",
@@ -11036,7 +11036,7 @@ PRODUCTS = [
             "Works copper, aluminium, mild steel and stainless, so a plumbing or refrigeration van carries one bender for mixed tube stock",
             "Match the former to the tube outside diameter before the first bend, so the radius suits the pipe run",
         ],
-        "related": ["ratchet-pipe-cutter-8-29mm", "quick-adjust-pipe-wrench", "mini-bolt-cutter-8inch"],
+        "related": ["ratchet-pipe-cutter-8-29mm", "electric-platform-pipe-bender", "mini-bolt-cutter-8inch"],
     },
     {
         "slug": "multifunction-wire-stripping-pliers",
@@ -11121,7 +11121,7 @@ PRODUCTS = [
             "Runs on the red or yellow battery pack formats, so a tiler works from packs already on the van",
             "On wall work the plate beds a large panel without a mallet, so the face is not bruised by tapping",
         ],
-        "related": ["dust-free-tile-cutting-machine", "glass-tile-vacuum-suction-lifter", "brushless-cordless-angle-grinder"],
+        "related": ["dust-free-tile-cutting-machine", "glass-tile-vacuum-suction-lifter", "tile-height-adjuster-10-50mm"],
     },
     {
         "slug": "cordless-rebar-tier",
@@ -11176,7 +11176,7 @@ PRODUCTS = [
             "Packs to 67.5 x 40 x 35 cm for transport between sites",
             "A pot that rolls to the work lets a gate or a trailer be stripped where it stands rather than carted to a booth",
         ],
-        "related": ["pneumatic-sandblaster-gun", "high-pressure-air-blow-gun", "pneumatic-needle-scaler"],
+        "related": ["pneumatic-sandblaster-gun", "pneumatic-pressure-pot-20l", "pneumatic-needle-scaler"],
     },
     {
         "slug": "pneumatic-rectangular-sanding-block",
@@ -11396,7 +11396,7 @@ PRODUCTS = [
             "Moulded case holds bits, sockets and a flexible shaft driver",
             "A brushless motor has no carbon brushes to replace, so the drill stays in service instead of going away for a service",
         ],
-        "related": ["brushless-cordless-drill", "cordless-drill-13mm-two-battery", "brushless-impact-drill-kit"],
+        "related": ["brushless-drill-quick-change-chuck", "cordless-drill-13mm-two-battery", "brushless-impact-drill-kit"],
     },
     {
         "slug": "cordless-drill-13mm-two-battery",
@@ -11425,7 +11425,7 @@ PRODUCTS = [
             "A two-speed trigger with a front-collar torque setting drives screws and bores holes from the same tool, so a fitter carries one drill to the job",
             "A side handle mounts on the collar for heavy drilling, which keeps the drill steady when a hole saw bites",
         ],
-        "related": ["brushless-cordless-drill", "corded-impact-drill-13mm", "12v-cordless-drill"],
+        "related": ["cordless-drill-48v-brushless", "corded-impact-drill-13mm", "12v-cordless-drill"],
     },
     {
         "slug": "pistol-air-drill-3-8-inch",
@@ -11735,7 +11735,7 @@ PRODUCTS = [
             "Bolts to an existing hopper or chute wall, so a bridging problem is solved with a drilled mounting rather than a new bin",
             "The silencer and PC8-01 fitting are supplied with the unit, so the air line is connected without a separate parts order",
         ],
-        "related": ["air-filter-regulator-lubricator-afc2000", "pneumatic-push-in-air-fitting-pc8", "pneumatic-air-pressure-regulator"],
+        "related": ["air-filter-regulator-lubricator-afc2000", "pneumatic-push-in-air-fitting-pc8", "pneumatic-turbine-vibrator-gt08"],
     },
     {
         "slug": "pneumatic-chamfering-tool-45-degree",
@@ -11928,7 +11928,7 @@ PRODUCTS = [
             "Light enough for one person to carry to a rooftop or into a service van",
             "A 5 kVA input rating is the figure to check against the site supply before the first rod is struck",
         ],
-        "related": ["110v-electric-demolition-hammer", "corded-impact-drill-13mm", "digital-soldering-iron-110v"],
+        "related": ["110v-electric-demolition-hammer", "gasless-mig-welder-200a", "digital-soldering-iron-110v"],
     },
     {
         "slug": "corded-jigsaw-710w",
@@ -12121,7 +12121,7 @@ PRODUCTS = [
             "The 29 mm projection leaves room for a full grip behind the bar on a flush door face",
             "Screws are supplied with each pull, so a fitted run is completed without a hardware trip mid-job",
         ],
-        "related": ["brass-half-moon-cabinet-pull-128mm", "new-chinese-style-single-hole-pull", "recessed-steel-cabinet-pull"],
+        "related": ["brass-half-moon-cabinet-pull-128mm", "new-chinese-style-single-hole-pull", "desk-cable-grommet-56mm"],
     },
     {
         "slug": "9-inch-ratchet-self-locking-pliers",
@@ -12367,7 +12367,7 @@ PRODUCTS = [
             "Black coated spring steel for outdoor use",
             "Four wood screws and two pins are supplied with each hinge, so fitting does not stall for a trip to the screw bin",
         ],
-        "related": ["self-closing-spring-hinge", "hidden-self-closing-spring-hinge", "heavy-duty-gate-t-hinge"],
+        "related": ["spring-loaded-gate-caster", "hidden-self-closing-spring-hinge", "heavy-duty-gate-t-hinge"],
     },
     {
         "slug": "casement-window-espagnolette-handle",
@@ -12668,7 +12668,7 @@ PRODUCTS = [
             "Corner sections available for internal and external turns",
             "Measure the gap left by the feet first, because the profile only covers 60 to 120 mm",
         ],
-        "related": ["adjustable-furniture-support-leg", "adjustable-cabinet-leg", "self-adhesive-door-bottom-seal"],
+        "related": ["g-profile-concealed-cabinet-pull", "adjustable-cabinet-leg", "self-adhesive-door-bottom-seal"],
     },
     {
         "slug": "manual-drain-auger-5m",
@@ -12695,7 +12695,7 @@ PRODUCTS = [
             "Drum keeps the spring coiled between jobs",
             "The 5 m spring is turned by hand at the blockage and reaches through a bath trap",
         ],
-        "related": ["quick-adjust-pipe-wrench", "ratchet-pipe-cutter-8-29mm", "industrial-water-pump-pliers"],
+        "related": ["drain-cleaning-machine-gq150", "ratchet-pipe-cutter-8-29mm", "industrial-water-pump-pliers"],
     },
     {
         "slug": "ceiling-paint-roller-kit-10-inch",
@@ -12830,7 +12830,7 @@ PRODUCTS = [
             "Runs from a standard workshop compressor at 0.8 MPa",
             "Regulator and lubricator on the column mean pressure is set at the press, not across the shop",
         ],
-        "related": ["pneumatic-hydraulic-jack-80t", "air-tapping-machine-m3-m12", "pneumatic-rivnut-gun"],
+        "related": ["pneumatic-hydraulic-jack-80t", "air-tapping-machine-m3-m12", "pneumatic-four-column-press-300kg"],
     },
     {
         "slug": "pneumatic-four-column-press-300kg",
@@ -12857,7 +12857,7 @@ PRODUCTS = [
             "Foot pedal leaves both hands free at the fixture",
             "The 100 mm stroke leaves room for a die spring or a taller part stack",
         ],
-        "related": ["pneumatic-hydraulic-jack-80t", "air-tapping-machine-m3-m12", "sc-series-pneumatic-cylinder"],
+        "related": ["pneumatic-bench-press-200kg", "air-tapping-machine-m3-m12", "sc-series-pneumatic-cylinder"],
     },
     {
         "slug": "nylon-cable-ties",
@@ -12883,7 +12883,7 @@ PRODUCTS = [
             "Flexible nylon resists ageing and cold-weather cracking",
             "Full-count packs, white and black, three widths",
         ],
-        "related": ["heavy-duty-plastic-pipe-clamp", "drywall-butterfly-expansion-anchor", "304-stainless-screw-nut-washer-kit"],
+        "related": ["cable-tie-tensioning-gun-ts600a", "drywall-butterfly-expansion-anchor", "304-stainless-screw-nut-washer-kit"],
     },
     {
         "slug": "wire-rope-clip-ubolt",
@@ -13143,7 +13143,7 @@ PRODUCTS = [
             "Coolant bottle rides on the carriage so the cut stays fed",
             "Rear grip and compact base let one person lift it onto a flange",
         ],
-        "related": ["pneumatic-hole-punch-6mm", "pneumatic-hole-punch-5mm", "tap-and-die-set-110pc"],
+        "related": ["pneumatic-hole-punch-6mm", "pneumatic-hole-punch-5mm", "square-post-base-anchor-bolts"],
     },
     {
         "slug": "drain-cleaning-machine-gq150",
@@ -13169,7 +13169,7 @@ PRODUCTS = [
             "Tubular frame doubles as a carry handle for one-man transport",
             "Clears floor drains, WCs, sinks and backwater traps",
         ],
-        "related": ["magnetic-drill-yb35", "pneumatic-solenoid-valve-4v210-08", "tap-and-die-set-110pc"],
+        "related": ["magnetic-drill-yb35", "pneumatic-solenoid-valve-4v210-08", "manual-drain-auger-5m"],
     },
     {
         "slug": "pneumatic-hole-punch-5mm",
@@ -13247,7 +13247,7 @@ PRODUCTS = [
             "Diaphragm is the only wetted moving part, so no stem packing leaks",
             "304 body suits washdown, CIP and skid-mounted process work",
         ],
-        "related": ["pneumatic-solenoid-valve-4v210-08", "304-stainless-wedge-expansion-bolt", "wire-rope-clip-ubolt"],
+        "related": ["pneumatic-solenoid-valve-4v210-08", "pneumatic-ball-valve-dn25", "wire-rope-clip-ubolt"],
     },
     {
         "slug": "chain-wrench-8-inch",
@@ -13377,7 +13377,7 @@ PRODUCTS = [
             "304 stainless will not bleed rust onto painted frames or fabric",
             "M5 body suits shade sails, guy lines, trellis and light rigging",
         ],
-        "related": ["bow-shackle-2-ton", "wire-rope-clip-ubolt", "304-stainless-wedge-expansion-bolt"],
+        "related": ["bow-shackle-2-ton", "fish-eye-bolt-m5-45", "pvc-coated-wire-rope-3mm-10m"],
     },
     {
         "slug": "carbon-steel-cabinet-door-straightener",
@@ -13455,7 +13455,7 @@ PRODUCTS = [
             "At 23 g the catch suits thin doors and drawer fronts",
             "White housing hides inside the carcass, plate screws to the door",
         ],
-        "related": ["cabinet-hinge-cup-damper", "hidden-self-closing-spring-hinge", "magnetic-door-stop"],
+        "related": ["carbon-steel-cabinet-door-straightener", "hidden-self-closing-spring-hinge", "magnetic-door-stop"],
     },
     {
         "slug": "hex-shank-wood-hole-cutter-12mm",
@@ -13637,7 +13637,7 @@ PRODUCTS = [
             "Punch and anvil are replaceable, so the tool is not a consumable",
             "Takes 19, 25 or 32 mm steel strap by model",
         ],
-        "related": ["pneumatic-carton-closing-stapler", "multi-purpose-air-staple-gun", "pneumatic-rivet-gun"],
+        "related": ["pneumatic-carton-closing-stapler", "multi-purpose-air-staple-gun", "manual-strapping-tensioner-13-19mm"],
     },
     {
         "slug": "aluminium-barn-door-pull",
@@ -13689,7 +13689,7 @@ PRODUCTS = [
             "Single mounting point suits narrow wall returns beside a shower",
             "Matte black matches black taps, shower frames and door hardware",
         ],
-        "related": ["chrome-wall-hook-rail-58cm", "over-door-hook-rack-8-hooks", "stainless-steel-adhesive-hook"],
+        "related": ["chrome-wall-hook-rail-58cm", "over-door-hook-rack-8-hooks", "stainless-steel-floor-drain-10x10"],
     },
     {
         "slug": "g-profile-concealed-cabinet-pull",
@@ -13715,7 +13715,7 @@ PRODUCTS = [
             "Cuts and mitres on site with a fine-tooth blade",
             "Anodised after extrusion so the recess colour stays even",
         ],
-        "related": ["matte-black-thumb-print-pull", "self-adhesive-black-cabinet-pull", "recessed-steel-cabinet-pull"],
+        "related": ["aluminium-kitchen-plinth-profile", "aluminum-stair-nosing-50mm", "aluminium-floor-transition-strip-7-15mm"],
     },
     {
         "slug": "heavy-duty-canvas-tool-bag",
@@ -14418,7 +14418,7 @@ PRODUCTS = [
             "Fluid, fan and air adjust independently for doors and rails",
             "Brass air cap and stainless needle hold settings through long runs",
         ],
-        "related": ["hvlp-gravity-spray-gun", "hvlp-pneumatic-spray-gun", "mini-spot-repair-spray-gun"],
+        "related": ["r500-lvlp-spray-gun", "hvlp-pneumatic-spray-gun", "mini-spot-repair-spray-gun"],
     },
     {
         "slug": "pvc-coated-wire-rope-3mm-10m",
@@ -14444,7 +14444,7 @@ PRODUCTS = [
             "Swaged ferrule at each end stops the hook pulling through",
             "10 m covers a balcony run or two shorter spans",
         ],
-        "related": ["wire-rope-clip-ubolt", "bow-shackle-2-ton", "turnbuckle-hook-eye-m5"],
+        "related": ["spring-snap-hook-m4", "bow-shackle-2-ton", "turnbuckle-hook-eye-m5"],
     },
     {
         "slug": "spring-snap-hook-m4",
@@ -14600,7 +14600,7 @@ PRODUCTS = [
             "3 mm steel drum stands up to sand and aggregate",
             "Tipping handwheel discharges straight into a barrow",
         ],
-        "related": ["handheld-electric-paddle-mixer", "14-inch-cut-off-saw-355mm", "110v-6-speed-corded-angle-grinder"],
+        "related": ["handheld-electric-paddle-mixer", "14-inch-cut-off-saw-355mm", "wet-dry-vacuum-55l-3200w"],
     },
     {
         "slug": "mitre-saw-255mm-1850w",
@@ -14678,7 +14678,7 @@ PRODUCTS = [
             "Full bore matches the pipe, so nothing settles in a step",
             "PTFE seat and 304 body handle corrosive media at 1.6 MPa",
         ],
-        "related": ["pneumatic-diaphragm-valve-dn15", "pneumatic-solenoid-valve-4v210-08", "stainless-pneumatic-quick-coupler"],
+        "related": ["pneumatic-diaphragm-valve-dn15", "pneumatic-parallel-gripper-mhz2-16d", "stainless-pneumatic-quick-coupler"],
     },
     {
         "slug": "short-arm-cabinet-hinge",
@@ -14704,7 +14704,7 @@ PRODUCTS = [
             "Slotted plate allows side and depth adjustment after hanging",
             "High-carbon steel body with a powder-coated finish",
         ],
-        "related": ["cabinet-hinge-cup-damper", "stainless-steel-soft-close-hinge", "electrical-cabinet-concealed-hinge"],
+        "related": ["cabinet-hinge-cup-damper", "aluminium-frame-glass-door-hinge", "electrical-cabinet-concealed-hinge"],
     },
     {
         "slug": "aluminium-frame-glass-door-hinge",
@@ -14730,7 +14730,7 @@ PRODUCTS = [
             "Straight arm gives full overlay on an aluminium frame profile",
             "Supplied bare so the frame decides the fixing",
         ],
-        "related": ["frameless-glass-door-hinge-304", "stainless-steel-soft-close-hinge", "cabinet-hinge-cup-damper"],
+        "related": ["frameless-glass-door-hinge-304", "short-arm-cabinet-hinge", "cabinet-hinge-cup-damper"],
     },
     {
         "slug": "low-profile-swivel-caster-3-inch",
@@ -14782,7 +14782,7 @@ PRODUCTS = [
             "Takes up to 64 mm of bench thickness",
             "1570 g casting that stays put under hand tools",
         ],
-        "related": ["curved-jaw-locking-pliers-10-inch", "industrial-water-pump-pliers", "quick-adjust-pipe-wrench"],
+        "related": ["curved-jaw-locking-pliers-10-inch", "heavy-duty-bench-vise-6-inch", "quick-adjust-pipe-wrench"],
     },
     {
         "slug": "heavy-duty-bench-vise-6-inch",
@@ -15146,7 +15146,7 @@ PRODUCTS = [
             "Tool-free blade change with an adjustable shoe plate",
             "2.25 kg with a front grip for overhead work",
         ],
-        "related": ["14-inch-cut-off-saw-355mm", "110v-electric-demolition-hammer", "5-inch-brushless-circular-saw-kit"],
+        "related": ["14-inch-cut-off-saw-355mm", "110v-electric-demolition-hammer", "mitre-saw-255mm-1850w"],
     },
     {
         "slug": "g10-pneumatic-air-pick",
