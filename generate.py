@@ -790,7 +790,7 @@ def search_ui():
 <div class="srch-in">
 <div class="srch-box">
 {mag_ico}
-<input id="srchQ" class="srch-q" type="search" placeholder="Search {len(PRODUCTS)} products - name, size or finish" aria-label="Search products" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="srchRes" aria-autocomplete="list" oninput="srchInput()" onkeydown="srchKey(event)">
+<input id="srchQ" class="srch-q" type="search" placeholder="Search products - name, size or finish" aria-label="Search products" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="srchRes" aria-autocomplete="list" oninput="srchInput()" onkeydown="srchKey(event)">
 <button class="srch-x" type="button" aria-label="Close search" onclick="srchClose()">&times;</button>
 </div>
 <div class="srch-res" id="srchRes" role="listbox" hidden></div>
