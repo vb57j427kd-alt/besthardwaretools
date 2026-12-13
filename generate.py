@@ -297,6 +297,11 @@ def index_html():
                       f'<div class="cat-b"><h3>{c["name"]}</h3><span>{meta}</span>'
                       f'<span class="go">Browse {c["name"]} &rarr;</span></div></a>')
     sections = ""
+    # Slugs already used above the category sections (hero mosaic + OEM cards). The rotated
+    # 9-card window is filtered against them so a product never appears twice on the homepage;
+    # the two pools are independent, so a change in catalogue size can otherwise slide the
+    # same SKU into both (2026-12-13: pneumatic-air-pressure-regulator, 39 cards / 38 unique).
+    used_top = {p["slug"] for p in picks.values()} | {p["slug"] for p in oem_picks}
     for cid in [c["id"] for c in CATEGORIES]:
         c = next(c for c in CATEGORIES if c["id"] == cid)
         items = [p for p in PRODUCTS if p["cat"] == c["id"]]
@@ -304,7 +309,7 @@ def index_html():
         # category section surfaces a different slice of the catalogue every day.
         offset = (day * 3) % len(items) if items else 0
         rotated = items[offset:] + items[:offset]
-        display_items = rotated[:9]
+        display_items = [p for p in rotated if p["slug"] not in used_top][:9]
         cards = "".join(product_card(p) for p in display_items)
         view_all = f'<div class="cta-row" style="justify-content:center;margin-top:34px"><a href="/category-{c["id"]}.html" class="btn btn-o">View All {c["name"]} ({len(items)})</a></div>' if len(items) > 9 else ""
         alt = ' class="alt"' if [c["id"] for c in CATEGORIES].index(cid) % 2 else ''
