@@ -820,11 +820,14 @@ def search_index():
     }, ensure_ascii=False, separators=(",", ":"))
 
 
+PRIVACY_UPDATED = "9 December 2026"  # date the notice wording last changed (commit 96f0de67); bump only when the text changes
+
+
 def privacy_html():
     """Privacy and cookie notice, written against what this site actually loads:
     GA4, Microsoft Clarity, the Formspree-backed quote form and WhatsApp click-to-chat.
     No advertising or retargeting scripts are present, so none are described here."""
-    updated = datetime.now().strftime("%d %B %Y")
+    updated = PRIVACY_UPDATED
     body = f"""<section><div class="wrap" style="max-width:860px">
 <h1 style="font-size:2.1rem;margin-bottom:8px">Privacy &amp; Cookie Notice</h1>
 <p style="color:var(--t3);font-size:.9rem;margin-bottom:30px">Last updated: {updated}</p>
@@ -898,7 +901,10 @@ def main():
         urls.append(f"<url><loc>{URL}category-{c['id']}.html</loc><priority>0.9</priority><changefreq>daily</changefreq></url>")
     for p in PRODUCTS:
         urls.append(f"<url><loc>{URL}products/{p['slug']}.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>")
-    urls.append(f"<url><loc>{URL}privacy.html</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>")
+    # privacy.html is deliberately NOT in the sitemap: the sitemap carries the homepage,
+    # the four category pages and the product pages only (see audit_site.py sitemap
+    # coverage). The notice is linked from the footer of every page, so it stays
+    # crawlable without widening the sitemap set.
     with open(os.path.join(BASE, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
     # privacy.html
