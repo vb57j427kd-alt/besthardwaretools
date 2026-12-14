@@ -18351,5 +18351,305 @@ PRODUCTS = [
         ],
         "related": ["pneumatic-vacuum-tube-lifter", "pneumatic-caulking-gun-310-600ml", "pneumatic-paint-mixer-10-30l"],
     },
+    {
+        "slug": "7-piece-flexible-ratcheting-wrench-set",
+        "cat": "hand-tools",
+        "name": "7-Piece Flexible Head Ratcheting Combination Wrench Set (8-14 mm)",
+        "badge": "Bestseller",
+        "price": "$14.30 - $21.44 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/7-piece-flexible-ratcheting-wrench-set.jpg",
+        "src": "https://detail.1688.com/offer/1076551753615.html",
+        "desc": "Seven ratcheting combination wrenches in chrome vanadium steel, each with a flexible head that lets the ring end swing clear of obstructions. The ratchet turns a fastener without the wrench leaving the nut, which is what makes the short arc work on fuel lines, brake pipes and engine mounts where a fixed wrench will not swing at all. The set covers the common metric sizes from 8 mm to 14 mm in one blow moulded case, with a moulded slot for each wrench so the set stays organised in a van or on a bench. Chrome vanadium steel with a polished finish gives the jaws the hardness to hold torque without spreading. Packed twenty sets per carton, single sets available.",
+        "specs": [
+            ["Pieces", "7"],
+            ["Material", "Chrome Vanadium Steel"],
+            ["Head", "Flexible Ratchet"],
+            ["Sizes", "8 mm to 14 mm"],
+            ["Finish", "Polished Chrome"],
+            ["Packing", "20 sets per carton"]
+        ],
+        "points": [
+            "Flexible head indexes around fuel lines and brake pipes",
+            "Chrome vanadium steel jaws hold torque without spreading",
+            "Seven metric sizes from 8 mm to 14 mm",
+            "Blow moulded case holds each wrench flat"
+        ],
+        "related": [
+            "40-piece-star-bit-socket-set",
+            "hex-bit-socket-set-1-2-inch",
+            "72-tooth-ratchet-wrench-set"
+        ],
+    },
+    {
+        "slug": "40-piece-star-bit-socket-set",
+        "cat": "hand-tools",
+        "name": "40-Piece Star Bit Socket Set in Blue Case",
+        "badge": "Hot",
+        "price": "$4.06 - $6.10 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/40-piece-star-bit-socket-set.jpg",
+        "src": "https://detail.1688.com/offer/977141068598.html",
+        "desc": "A forty piece star and hex bit socket set for torx, spline and hex fasteners on cars, bikes and machinery. Bits are machined from S2 alloy steel for high hardness and toughness, then finished to resist water and rust, so the set survives the humidity of a workshop. The sockets take a standard 3/8 inch or 1/2 inch drive, and the set includes matching 3/8 and 1/2 inch socket adaptors, so it runs on whatever ratchet, breaker bar or torque wrench is already on the bench. Long and short bit lengths are included for recessed fasteners. Everything sits in a reinforced blue case measuring 320 by 135 by 35 mm and weighing about 1.5 kg, with a moulded tray that keeps each piece in place between jobs.",
+        "specs": [
+            ["Pieces", "40"],
+            ["Bit Material", "S2 Alloy Steel"],
+            ["Drives", "3/8 inch and 1/2 inch"],
+            ["Adaptors", "3/8 and 1/2 inch included"],
+            ["Case Size", "320 x 135 x 35 mm"],
+            ["Weight", "approx. 1.5 kg"]
+        ],
+        "points": [
+            "S2 alloy bits for high hardness and toughness",
+            "3/8 and 1/2 inch adaptors included",
+            "Water and rust resistant finish",
+            "Reinforced blue case, 320 x 135 x 35 mm"
+        ],
+        "related": [
+            "hex-bit-socket-set-1-2-inch",
+            "10-piece-socket-rail-set",
+            "impact-socket-set-3-4-inch-21-piece"
+        ],
+    },
+    {
+        "slug": "hex-bit-socket-set-1-2-inch",
+        "cat": "hand-tools",
+        "name": "1/2 Inch Drive Hex Bit Socket Set",
+        "badge": "Hot",
+        "price": "$3.06 - $4.58 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/hex-bit-socket-set-1-2-inch.jpg",
+        "src": "https://detail.1688.com/offer/971155072653.html",
+        "desc": "A 1/2 inch drive hex bit socket set for high torque work on hex socket head screws, with bit sockets forged from S2 alloy steel and hardened through so the tip does not shear under load. The bit sockets use a four point recess with a retaining groove and ball, so the bit locks into the socket and the socket locks onto the ratchet instead of dropping into an engine bay. Both 1/2 inch and 3/8 inch drive interfaces are available, and the range is offered in nine piece short and long builds, eleven and fifteen piece bronze bit sets, and forty or forty one piece kits in a plastic or metal case. Long bits reach recessed fasteners on gearbox and suspension assemblies. Used in automotive repair, machine assembly and general maintenance.",
+        "specs": [
+            ["Drive", "1/2 inch (3/8 inch option)"],
+            ["Bit Material", "S2 Alloy Steel"],
+            ["Set Options", "9 / 11 / 15 / 40 / 41 pieces"],
+            ["Retention", "Groove and Ball"],
+            ["Case", "Plastic or Metal"],
+            ["Finish", "Bronze or Natural"]
+        ],
+        "points": [
+            "S2 alloy bits, hardened through to resist shearing",
+            "Groove and ball retention on bit and socket",
+            "1/2 inch drive with 3/8 inch option",
+            "Long bit sockets reach recessed fasteners"
+        ],
+        "related": [
+            "10-piece-socket-rail-set",
+            "187-piece-automotive-tool-set",
+            "socket-set-46pc-chrome-vanadium"
+        ],
+    },
+    {
+        "slug": "10-piece-socket-rail-set",
+        "cat": "hand-tools",
+        "name": "10-Piece Socket Rail Set (1/4, 3/8, 1/2 Inch Drives)",
+        "badge": "New",
+        "price": "$1.10 - $1.66 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/10-piece-socket-rail-set.jpg",
+        "src": "https://detail.1688.com/offer/961775780986.html",
+        "desc": "A ten piece socket rail set in chrome vanadium steel, offered in 1/4 inch, 3/8 inch and 1/2 inch drive configurations with short and long socket options. Each socket is chrome plated for corrosion resistance and clips onto the rail, so a set can be dropped into a tool bag or hung on a pegboard without the sockets migrating. The rail itself has a moulded clip at one end for hanging. Ten piece and nine piece builds are available, covering the sizes used on cars, motorcycles, bicycles and general machinery. Because the sockets are sold on their own rail, this is a simple line to stock alongside ratchets and extensions, and a low cost way for a workshop to replace lost sizes. Supplied one set per carton, minimum one set.",
+        "specs": [
+            ["Pieces", "10"],
+            ["Material", "Chrome Vanadium Steel"],
+            ["Drives", "1/4, 3/8, 1/2 inch"],
+            ["Socket Types", "Short and Long"],
+            ["Finish", "Chrome Plated"],
+            ["Holder", "Moulded Rail with Hanging Clip"]
+        ],
+        "points": [
+            "Ten sockets on a rail, no lost sizes",
+            "1/4, 3/8 and 1/2 inch drive options",
+            "Chrome plated for corrosion resistance",
+            "Rail has a clip for hanging on a pegboard"
+        ],
+        "related": [
+            "187-piece-automotive-tool-set",
+            "7-piece-flexible-ratcheting-wrench-set",
+            "12pc-socket-ratchet-set-crv"
+        ],
+    },
+    {
+        "slug": "187-piece-automotive-tool-set",
+        "cat": "hand-tools",
+        "name": "187-Piece Automotive Tool Set in Aluminium Case",
+        "badge": "Bestseller",
+        "price": "$35.74 - $53.60 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/187-piece-automotive-tool-set.jpg",
+        "src": "https://detail.1688.com/offer/1093889283028.html",
+        "desc": "A 187 piece automotive and maintenance tool set packed in a ribbed aluminium case with a folding handle and corner bumpers, built for technicians who work out of a vehicle rather than a fixed bay. The contents cover routine service work: sockets with a ratchet, double ended and adjustable wrenches, pliers including water pump and locking types, screwdrivers, a bit driver with connecting rod, a utility knife, a caulking gun and a spirit level. Tools are polished and heat treated for hardness and torque, and a moulded insert holds them so nothing shifts in transit. One case carries enough to strip and rebuild most assemblies, which makes it a practical starter kit for a new workshop or a fleet maintenance set that stays with the vehicle.",
+        "specs": [
+            ["Pieces", "187"],
+            ["Contents", "Sockets, Wrenches, Pliers, Screwdrivers, Bit Driver"],
+            ["Extras", "Utility Knife, Caulking Gun, Spirit Level"],
+            ["Case", "Ribbed Aluminium"],
+            ["Finish", "Polished and Heat Treated"],
+            ["Packing", "1 set per carton"]
+        ],
+        "points": [
+            "187 pieces covering sockets, wrenches, pliers and screwdrivers",
+            "Ribbed aluminium case with corner bumpers",
+            "Polished and heat treated for hardness and torque",
+            "Moulded insert keeps tools in place in transit"
+        ],
+        "related": [
+            "7-piece-flexible-ratcheting-wrench-set",
+            "40-piece-star-bit-socket-set",
+            "tap-and-die-set-110pc"
+        ],
+    },
+    {
+        "slug": "99-piece-titanium-drill-bit-set",
+        "cat": "power-tools",
+        "name": "99-Piece Titanium Coated HSS Twist Drill Bit Set (1.5-10 mm)",
+        "badge": "Bestseller",
+        "price": "$2.97 - $4.45 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/99-piece-titanium-drill-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/641704057226.html",
+        "desc": "A 99 piece set of titanium coated HSS twist drills covering 1.5 mm to 10 mm in ten diameter steps, supplied in a compartment case. The size mix is weighted to the diameters that wear out first: sixteen 1.5 mm bits, fifteen 2.5 mm, ten 3.2 mm, eight 3.5 mm, three each of 3 mm, 4 mm and 4.5 mm, and two each of 5.5 mm, 6.5 mm, 8 mm and 10 mm. Titanium nitride coating raises surface hardness and cuts friction, so the flutes clear chips and the cutting edge lasts longer in steel, aluminium and plastic. Straight shanks fit any drill chuck, keyless chuck or drill press. A practical restock line for hardware retailers, maintenance stores and anyone who burns through small drills on pilot holes.",
+        "specs": [
+            ["Pieces", "99"],
+            ["Diameter Range", "1.5 mm to 10 mm"],
+            ["Sizes", "10"],
+            ["Material", "HSS with TiN Coating"],
+            ["Shank", "Straight"],
+            ["Case", "Compartment Case"]
+        ],
+        "points": [
+            "Ten diameter steps from 1.5 mm to 10 mm",
+            "Size mix weighted to the fast wearing small diameters",
+            "TiN coating reduces friction and holds an edge",
+            "Straight shanks fit any drill chuck"
+        ],
+        "related": [
+            "100-piece-drill-and-hole-saw-set",
+            "60-piece-number-drill-bit-set",
+            "brushless-cordless-drill"
+        ],
+    },
+    {
+        "slug": "100-piece-drill-and-hole-saw-set",
+        "cat": "power-tools",
+        "name": "100-Piece Drill Bit and Hole Saw Set in Blow Case",
+        "badge": "Hot",
+        "price": "$9.75 - $14.63 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/100-piece-drill-and-hole-saw-set.jpg",
+        "src": "https://detail.1688.com/offer/985741205981.html",
+        "desc": "A 100 piece drilling set that puts twist drills, masonry drills, brad point wood drills, spade bits and hole saws in one blow moulded case. The mix covers the three materials a fitter meets on site, metal, concrete and timber, plus the larger bores needed for pipe, cable and downlight work, so one case replaces four separate packs on the van shelf. Bits sit in moulded pockets that hold them upright, so nothing scatters when the case is carried to the job. Blow moulded and injection moulded case versions are both available, which lets a buyer choose between trade packaging and retail presentation. Supplied one set per carton, minimum one box, with OEM and ODM packing supported, so a reseller can stock one reference instead of four separate packs.",
+        "specs": [
+            ["Pieces", "100"],
+            ["Bit Types", "Twist, Masonry, Brad Point, Spade, Hole Saw"],
+            ["Material", "High Speed Steel"],
+            ["Application", "Metal, Concrete, Timber"],
+            ["Case", "Blow Moulded or Injection Moulded"],
+            ["Packing", "1 set per carton"]
+        ],
+        "points": [
+            "Twist, masonry, wood, spade and hole saw pieces in one case",
+            "Moulded pockets keep bits upright on site",
+            "Covers metal, concrete and timber",
+            "Blow moulded or injection moulded case options"
+        ],
+        "related": [
+            "60-piece-number-drill-bit-set",
+            "10-piece-diamond-glass-hole-saw-set",
+            "12v-cordless-drill"
+        ],
+    },
+    {
+        "slug": "60-piece-number-drill-bit-set",
+        "cat": "power-tools",
+        "name": "60-Piece Numbered Drill Bit Set (No. 1 to No. 60), Titanium Coated",
+        "badge": "New",
+        "price": "$7.31 - $10.97 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/60-piece-number-drill-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/600039068509.html",
+        "desc": "Sixty numbered drill bits, No. 1 to No. 60, straight shank and titanium coated, standing in a two tier index that keeps every size readable at a glance. Numbered drills are what a precision job needs: jewellery, circuit boards, plastics, and pilot holes where a fractional bit is either a little too big or a little too small. Titanium nitride coating cuts friction and keeps the flutes clear, so the small diameters do not clog and snap. Straight shanks fit hand drills, drill presses and rotary tools. The index lifts out of its case, so it can sit on the bench while you work and go back in one movement. Supplied one set per carton, minimum one set, so a shop can carry the full size range without committing to a pallet.",
+        "specs": [
+            ["Pieces", "60"],
+            ["Sizes", "No. 1 to No. 60"],
+            ["Material", "HSS with TiN Coating"],
+            ["Shank", "Straight"],
+            ["Index", "Two Tier Stand"],
+            ["Packing", "1 set per carton"]
+        ],
+        "points": [
+            "Sixty numbered sizes from No. 1 to No. 60",
+            "TiN coating keeps the flutes clear",
+            "Two tier index lifts out to sit on the bench",
+            "Straight shanks fit drills, presses and rotary tools"
+        ],
+        "related": [
+            "10-piece-diamond-glass-hole-saw-set",
+            "wood-hole-saw-set",
+            "21v-brushless-drill-kit-10mm"
+        ],
+    },
+    {
+        "slug": "10-piece-diamond-glass-hole-saw-set",
+        "cat": "power-tools",
+        "name": "10-Piece Diamond Coated Glass Hole Saw Set",
+        "badge": "New",
+        "price": "$1.18 - $1.78 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/10-piece-diamond-glass-hole-saw-set.jpg",
+        "src": "https://detail.1688.com/offer/643490243004.html",
+        "desc": "Ten electroplated diamond hole saws for drilling glass, mirror, tile and other brittle sheet without chipping the edge. Diamond grit is bonded around the rim, so the saw grinds its way through rather than cutting, which is what keeps laminated and tempered glass from cracking out. The range is offered in four diameter bands, 3 to 50 mm, 6 to 30 mm, 6 to 32 mm and 8 to 50 mm, ten pieces per set, packed in a case or a pouch. A slot in the barrel lets coolant and swarf escape, and wet cutting gives the longest life. Fits a standard drill chuck and suits glaziers, shopfitters and anyone fitting mirrors, splashbacks or display cases. Supplied one set per carton, minimum one set.",
+        "specs": [
+            ["Pieces", "10"],
+            ["Grit", "Electroplated Diamond"],
+            ["Diameter Bands", "3-50 / 6-30 / 6-32 / 8-50 mm"],
+            ["Shank", "Straight"],
+            ["Cooling", "Wet Cutting"],
+            ["Packing", "Case or Pouch"]
+        ],
+        "points": [
+            "Diamond rim grinds instead of cutting, no chipping",
+            "Four diameter bands from 3 mm to 50 mm",
+            "Slotted barrel clears coolant and swarf",
+            "Ten pieces per set, case or pouch"
+        ],
+        "related": [
+            "wood-hole-saw-set",
+            "99-piece-titanium-drill-bit-set",
+            "diamond-core-drill-3000w-stand"
+        ],
+    },
+    {
+        "slug": "wood-hole-saw-set",
+        "cat": "power-tools",
+        "name": "Wood Hole Saw Set with Hex Shank Arbors (14-168 mm)",
+        "badge": "Hot",
+        "price": "$2.34 - $3.52 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/wood-hole-saw-set.jpg",
+        "src": "https://detail.1688.com/offer/912064996953.html",
+        "desc": "A wood hole saw set for downlights, door locks, pipe and cable runs, cut from 55 carbon steel with a tilted tooth pattern that spreads the load and keeps the saw from wandering off the mark. Cutting depth runs to 25 mm, enough for plasterboard, softwood boards and thin sheet metal, and the multi flute body clears chips fast so the teeth do not burn. Sets are offered in five, eight and thirteen piece builds spanning 14 mm to 168 mm, with hex shank arbors, a multi purpose hole saw, a plug cutting saw and a lock installation saw in the larger kits. A removable double arbor takes round and triangle shank drills. Everything stores in a thick PVC case.",
+        "specs": [
+            ["Set Options", "5 / 8 / 13 pieces"],
+            ["Diameter Range", "14 mm to 168 mm"],
+            ["Cutting Depth", "up to 25 mm"],
+            ["Body Material", "55 Carbon Steel"],
+            ["Shank", "Hex, Removable Double Arbor"],
+            ["Case", "Thick PVC"]
+        ],
+        "points": [
+            "Tilted teeth spread the load and stop the saw wandering",
+            "Cutting depth up to 25 mm through board and thin sheet",
+            "Diameter range from 14 mm to 168 mm",
+            "Removable double arbor takes round and triangle shanks"
+        ],
+        "related": [
+            "99-piece-titanium-drill-bit-set",
+            "100-piece-drill-and-hole-saw-set",
+            "bench-drill-press-tilting-table"
+        ],
+    },
 ]
 RELATED_INDEX = {p["slug"]: p for p in PRODUCTS}
