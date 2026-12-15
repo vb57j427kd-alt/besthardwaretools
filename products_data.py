@@ -18702,5 +18702,305 @@ PRODUCTS = [
             "bench-drill-press-tilting-table"
         ],
     },
+    {
+        "slug": "64-piece-socket-and-ratchet-set",
+        "cat": "hand-tools",
+        "name": "64-Piece Socket and Ratchet Set (3/8 Inch Drive, CR-V)",
+        "badge": "Bestseller",
+        "price": "$10.56 - $15.84 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/64-piece-socket-and-ratchet-set.jpg",
+        "src": "https://detail.1688.com/offer/976817640127.html",
+        "desc": "A 64-piece socket and ratchet set built around a 72-tooth ratchet with a forward and reverse switch and a quick-release button, so sockets drop off the drive square without prying. Sockets and accessories are made from CR-V alloy steel with an electroplated finish, and the set covers 6 mm to 22 mm in 3/8 inch drive hex sockets, plus a 3/8 inch extension bar, a 3/8 inch adapter, a 1/4 inch bit adapter, a universal joint and a stubby ratchet handle. Forty 25 mm screwdriver bits cover Phillips, slotted, hex, Torx, U-shape, triangle and Y-type tips, and a magnetizer in the case charges or releases them. Everything lays out in a moulded grey blow case measuring 235 x 135 x 60 mm and weighing 1736 g, compact enough for a toolbox drawer or a car boot.",
+        "specs": [
+            ["Pieces", "64"],
+            ["Drive", "3/8 inch (Mid-Size)"],
+            ["Material", "CR-V Alloy Steel, Electroplated"],
+            ["Ratchet", "72 Teeth, Forward / Reverse, Quick Release"],
+            ["Socket Range", "6 mm to 22 mm"],
+            ["Case", "Moulded Case, 235 x 135 x 60 mm"]
+        ],
+        "points": [
+            "72-tooth ratchet with quick-release button and forward/reverse switch",
+            "CR-V alloy steel sockets and accessories, electroplated finish",
+            "40 screwdriver bits plus magnetizer in the same case",
+            "Socket range 6 mm to 22 mm on 3/8 inch drive"
+        ],
+        "related": [
+            "40-piece-star-bit-socket-set",
+            "12pc-socket-ratchet-set-crv",
+            "40-piece-imperial-tap-and-die-set"
+        ],
+    },
+    {
+        "slug": "40-piece-imperial-tap-and-die-set",
+        "cat": "hand-tools",
+        "name": "40-Piece Imperial Tap and Die Set (4-40 to 1/2-13, Carbon Steel)",
+        "badge": "Hot",
+        "price": "$13.00 - $19.50 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/40-piece-imperial-tap-and-die-set.jpg",
+        "src": "https://detail.1688.com/offer/669293297629.html",
+        "desc": "A 40-piece imperial tap and die set for cutting and restoring inch threads in the workshop. The set covers common imperial threads from 4-40 up to 1/2-13, with the taps and matching round dies stored in a blue metal case alongside the tooling needed to run them: a die stock, a T-type tap wrench, a plain tap wrench, a screwdriver for the adjusting screws and a thread pitch gauge for checking a thread before work starts. Taps are intended for through-hole threading, and the dies are held square in the die stock so the thread starts true. Carbon steel construction suits general repair and maintenance on machinery, pipe fittings, automotive parts and fixtures. Each piece sits in its own cutout, so the set can be checked at a glance before a job.",
+        "specs": [
+            ["Pieces", "40"],
+            ["Thread Standard", "Imperial (UNC / UNF)"],
+            ["Size Range", "4-40 to 1/2-13"],
+            ["Material", "Carbon Steel"],
+            ["Included Tools", "Die Stock, T-Type Tap Wrench, Tap Wrench, Screwdriver, Thread Pitch Gauge"],
+            ["Case", "Blue Metal Case"]
+        ],
+        "points": [
+            "40 pieces covering imperial threads from 4-40 to 1/2-13",
+            "Taps and matching round dies supplied for each thread size",
+            "Die stock, two tap wrenches, screwdriver and thread pitch gauge included",
+            "Cutouts hold every piece in a blue metal case"
+        ],
+        "related": [
+            "tap-and-die-set-110pc",
+            "tap-wrench-set-6pc",
+            "24-in-1-ratchet-screwdriver-set"
+        ],
+    },
+    {
+        "slug": "24-in-1-ratchet-screwdriver-set",
+        "cat": "hand-tools",
+        "name": "24-in-1 Ratchet Screwdriver Set, T-Handle (58-Tooth, 40 N.m)",
+        "badge": "New",
+        "price": "$2.11 - $3.17 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/24-in-1-ratchet-screwdriver-set.jpg",
+        "src": "https://detail.1688.com/offer/1000405059580.html",
+        "desc": "A 24-in-1 ratchet screwdriver that puts a 58-tooth ratchet and a T-handle in one compact tool. The gear runs forward and reverse, and the rated maximum torque is 40 N.m, enough for machine screws, cabinet hinges, appliance panels and bicycle fittings without reaching for a separate driver. Bits are magnetic, so they hold on a screw head while the other hand steadies the workpiece, and the connector bar has a black oxide finish. Twenty-four tips are stored under the lid of a moulded case that measures 175 x 110 x 40 mm and weighs 375 g, so the whole set travels in a tool bag or a jacket pocket. It suits assembly, electrical service and household repair where a fixed screwdriver will not fit or will not break a tight screw loose.",
+        "specs": [
+            ["Pieces", "24 in 1"],
+            ["Ratchet", "58 Teeth, Forward / Reverse"],
+            ["Max Torque", "40 N.m"],
+            ["Bits", "Magnetic"],
+            ["Weight", "375 g"],
+            ["Case", "Moulded Case, 175 x 110 x 40 mm"]
+        ],
+        "points": [
+            "24 tips in a single T-handle ratchet driver",
+            "58-tooth ratchet with forward and reverse",
+            "Rated 40 N.m maximum torque",
+            "Magnetic bits stored in a moulded case"
+        ],
+        "related": [
+            "43pc-magnetic-screwdriver-set",
+            "14-in-1-insulated-ratchet-screwdriver-set",
+            "4-piece-circlip-plier-set"
+        ],
+    },
+    {
+        "slug": "4-piece-circlip-plier-set",
+        "cat": "hand-tools",
+        "name": "4-Piece Circlip Plier Set, 7 Inch (Internal and External)",
+        "badge": "Hot",
+        "price": "$3.53 - $5.29 /set",
+        "moq": "MOQ 2 sets",
+        "img": "/images/4-piece-circlip-plier-set.jpg",
+        "src": "https://detail.1688.com/offer/952485243189.html",
+        "desc": "A four-piece circlip plier set covering both internal and external rings in straight and bent jaw versions, so retaining rings on shafts and in bores can be fitted or pulled without hunting for the right pair. Each plier is 7 inch long with a 25 mm head, high carbon steel bodies and a phosphated finish for corrosion resistance, and the handles carry a cross-hatch anti-slip pattern for grip with oily hands. The four pliers sit in cutouts in a green blow case measuring 290 x 105 x 45 mm, and the cased set weighs 885 g. Suited to gearbox, bearing, electric motor and machinery work where circlips hold shafts, pulleys and covers in place. Supplied as four pliers in the case, minimum order two sets.",
+        "specs": [
+            ["Pieces", "4 Pliers"],
+            ["Length", "7 inch"],
+            ["Type", "Internal / External, Straight / Bent"],
+            ["Head Diameter", "25 mm"],
+            ["Material", "High Carbon Steel, Phosphated"],
+            ["Case", "Green Case, 290 x 105 x 45 mm"]
+        ],
+        "points": [
+            "Four pliers cover internal and external circlips",
+            "Straight and bent jaws in the same set",
+            "7 inch pliers with 25 mm heads",
+            "Cross-hatch anti-slip handles, phosphated finish"
+        ],
+        "related": [
+            "7-piece-flexible-ratcheting-wrench-set",
+            "9-inch-ratchet-self-locking-pliers",
+            "15-piece-screw-extractor-set"
+        ],
+    },
+    {
+        "slug": "15-piece-screw-extractor-set",
+        "cat": "hand-tools",
+        "name": "15-Piece Screw Extractor Set with HSS Drill Bits (CR-V)",
+        "badge": "New",
+        "price": "$4.55 - $6.83 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/15-piece-screw-extractor-set.jpg",
+        "src": "https://detail.1688.com/offer/950528912344.html",
+        "desc": "A 15-piece screw extractor set for pulling broken, seized or round-headed screws and studs. Seven coarse-thread extractors are paired with seven HSS twist drill bits, plus a centre punch for marking the hole and a 1/4 inch hex shank adapter that lets the bits run in a cordless drill or a bit driver. The extractors are forged from CR-V steel with a reverse thread that bites deeper as the screw turns out, and the printed size table steps from screws of about 3 mm up to 18 mm. Bit length is 100 mm, and the set stores in a red moulded case with one cutout per piece. Useful for stripped hex sockets, rusted exhaust bolts, plumbing fittings and machine screws that have lost their heads.",
+        "specs": [
+            ["Pieces", "15 (7 Extractors, 7 Drill Bits, 1 Centre Punch)"],
+            ["Material", "CR-V Steel Extractors, HSS Drill Bits"],
+            ["Size Range", "3 mm to 18 mm"],
+            ["Bit Length", "100 mm"],
+            ["Shank", "1/4 inch Hex"],
+            ["Case", "Red Moulded Case"]
+        ],
+        "points": [
+            "Seven coarse-thread extractors with matching HSS drill bits",
+            "CR-V reverse-thread extractors bite deeper as they turn",
+            "Centre punch and 1/4 inch hex shank adapter included",
+            "Size range from 3 mm to 18 mm"
+        ],
+        "related": [
+            "50pc-crv-screwdriver-bit-set",
+            "adjustable-tap-wrench-m5-m20",
+            "64-piece-socket-and-ratchet-set"
+        ],
+    },
+    {
+        "slug": "12-piece-router-bit-set-1-4-inch-shank",
+        "cat": "power-tools",
+        "name": "12-Piece Router Bit Set, 1/4 Inch Shank (Wooden Case)",
+        "badge": "Bestseller",
+        "price": "$6.99 - $10.48 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/12-piece-router-bit-set-1-4-inch-shank.jpg",
+        "src": "https://detail.1688.com/offer/575700369093.html",
+        "desc": "A 12-piece router bit set for trimming, edge profiling and grooving with a trim router or a plunging router. Each bit runs a 1/4 inch shank with C3 tungsten carbide tips brazed to the body by high-frequency welding, which keeps the cutting edge sharp in hardwood, softwood, MDF, plywood and laminate. The line-up covers straight, rounding over, cove box, dovetail, chamfer, roman ogee and 90 degree V-groove profiles, with ball bearing guides on the profiling bits so the cut follows a template or a prepared edge. Printed labels under each bit show the profile, so the right cutter can be matched to a job at a glance. The set stores in a hinged wooden box with a metal latch, and suits furniture, cabinetry, template work and door trimming.",
+        "specs": [
+            ["Pieces", "12"],
+            ["Shank", "1/4 inch"],
+            ["Cutter", "C3 Tungsten Carbide Tips"],
+            ["Profiles", "Straight, Rounding Over, Cove Box, Dovetail, Chamfer, Roman Ogee, V-Groove"],
+            ["Materials", "Wood, MDF, Plywood, Laminate"],
+            ["Case", "Hinged Wooden Box"]
+        ],
+        "points": [
+            "C3 tungsten carbide tipped bits on 1/4 inch shanks",
+            "Bearing guided profiles follow templates and prepared edges",
+            "Twelve profiles from straight to roman ogee",
+            "Hinged wooden case with printed profile labels"
+        ],
+        "related": [
+            "corded-wood-trim-router",
+            "wood-hole-saw-set",
+            "15-piece-router-bit-set-8mm-shank"
+        ],
+    },
+    {
+        "slug": "15-piece-router-bit-set-8mm-shank",
+        "cat": "power-tools",
+        "name": "15-Piece Router Bit Set, 8 mm Shank (Wooden Case)",
+        "badge": "New",
+        "price": "$7.80 - $11.70 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/15-piece-router-bit-set-8mm-shank.jpg",
+        "src": "https://detail.1688.com/offer/624209665815.html",
+        "desc": "A 15-piece router bit set on 8 mm shanks, for woodworking with a router that runs a metric collet. The set covers the everyday profiles a bench needs: straight bits for grooves and dados, rounding over, cove box, dovetail, chamfer, roman ogee and a 90 degree V-groove, with bearing guides on the profiling bits so the cut can follow a template or an existing edge. Bits are suited to wood, MDF, composite board and laminate. Each bit sits in its own cutout in the wooden case, with a printed label below showing the profile and size, so the right bit can be picked without measuring. The set is a practical starting kit for cabinet doors, drawer fronts, shelving, skirting and jig work where a 1/4 inch shank feels light.",
+        "specs": [
+            ["Pieces", "15"],
+            ["Shank", "8 mm"],
+            ["Profiles", "Straight, Rounding Over, Cove Box, Dovetail, Chamfer, Roman Ogee, V-Groove"],
+            ["Materials", "Wood, MDF, Composite Board, Laminate"],
+            ["Guides", "Ball Bearing Guides on Profiling Bits"],
+            ["Case", "Hinged Wooden Box"]
+        ],
+        "points": [
+            "15 bits on 8 mm shanks for metric collet routers",
+            "Straight, rounding over, cove box, dovetail and chamfer profiles",
+            "Bearing guided bits follow templates and existing edges",
+            "Wooden case with printed profile labels under each bit"
+        ],
+        "related": [
+            "corded-wood-trim-router",
+            "99-piece-titanium-drill-bit-set",
+            "4-piece-multi-material-saw-blade-set"
+        ],
+    },
+    {
+        "slug": "4-piece-multi-material-saw-blade-set",
+        "cat": "power-tools",
+        "name": "4-Piece Multi-Material Saw Blade Set, 89 mm (TCT, Diamond, HSS)",
+        "badge": "Hot",
+        "price": "$1.09 - $1.63 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/4-piece-multi-material-saw-blade-set.jpg",
+        "src": "https://detail.1688.com/offer/1060436343731.html",
+        "desc": "A four-piece saw blade set for cutting plastic, wood, aluminium and stone. The 89 mm blades share a 10 mm bore and are rated to a maximum speed of 6200 rpm. The set brings together a diamond dry-cut blade for tile, stone and masonry, an HSS blade for thinner metal sections and two carbide-tipped blades for timber, boards and plastic, so one compact saw can move between materials without a trip to the store. Because all four blades run the same diameter and bore, they swap straight into the same machine. The blades are packed in an OPP bag. Useful for fitting work, shop builds, model making and general bench work where a full rack of blades would be overkill.",
+        "specs": [
+            ["Pieces", "4"],
+            ["Diameter", "89 mm"],
+            ["Bore", "10 mm"],
+            ["Max Speed", "6200 RPM"],
+            ["Blade Types", "TCT Carbide, Diamond Dry-Cut, HSS"],
+            ["Materials", "Plastic, Wood, Aluminium, Stone"]
+        ],
+        "points": [
+            "Four 89 mm blades for plastic, wood, aluminium and stone",
+            "Diamond dry-cut, HSS and two carbide-tipped blades in one set",
+            "Common 10 mm bore, rated to 6200 rpm",
+            "Swaps between materials without changing machines"
+        ],
+        "related": [
+            "10-piece-diamond-glass-hole-saw-set",
+            "wood-hole-saw-set",
+            "5-piece-wood-carving-disc-set"
+        ],
+    },
+    {
+        "slug": "5-piece-wood-carving-disc-set",
+        "cat": "power-tools",
+        "name": "5-Piece Wood Carving Disc Set, 85 mm (Curved, Flat, Bevel, Right Angle)",
+        "badge": "Hot",
+        "price": "$2.76 - $4.14 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/5-piece-wood-carving-disc-set.jpg",
+        "src": "https://detail.1688.com/offer/1060381919243.html",
+        "desc": "A five-piece carving disc set that turns an angle grinder with a 22 mm bore into a shaping tool for wood. The 85 mm discs carry rasp-style teeth raised from the rim, so they hog off timber quickly without loading up the way sandpaper does, and the set covers curved, flat, bevel and right-angle profiles for hollowing, chamfering, rounding edges and roughing out. One dish-shaped disc reaches into concave work such as bowls, trays and chair seats, while the flatter discs shape boards, beams and square sections. The discs have a gold finish. Suited to softwood, hardwood and manufactured boards, and to furniture makers, boat builders and anyone who wants to remove waste before finishing by hand. The 22 mm bore fits common angle grinder spindles.",
+        "specs": [
+            ["Pieces", "5"],
+            ["Disc Diameter", "85 mm"],
+            ["Bore", "22 mm"],
+            ["Profiles", "Curved, Flat, Bevel, Right Angle"],
+            ["Application", "Wood Shaping and Carving"],
+            ["Mounting", "Angle Grinder, 22 mm Bore"]
+        ],
+        "points": [
+            "Five 85 mm discs in curved, flat, bevel and right-angle profiles",
+            "Rasp teeth remove timber fast without clogging like sandpaper",
+            "Dish-shaped disc reaches into concave work",
+            "Fits angle grinders with a 22 mm bore"
+        ],
+        "related": [
+            "100-piece-drill-and-hole-saw-set",
+            "handheld-electric-rotary-tool",
+            "22-piece-polishing-pad-set"
+        ],
+    },
+    {
+        "slug": "22-piece-polishing-pad-set",
+        "cat": "power-tools",
+        "name": "22-Piece Polishing Pad Set, 3 Inch (Sponge, Wool, Backing Plate)",
+        "badge": "Bestseller",
+        "price": "$1.38 - $2.07 /set",
+        "moq": "MOQ 2 sets",
+        "img": "/images/22-piece-polishing-pad-set.jpg",
+        "src": "https://detail.1688.com/offer/573093455147.html",
+        "desc": "A 22-piece polishing pad set for finishing paint, gelcoat, metal and plastic, sized at 3 inch so it suits a cordless drill or a small polisher. The pads are self-adhesive and backed with hook-and-loop cloth, so they press onto the backing plate and peel off when the grade changes. Foam pads come in flat, wave and orange-peel faces and in several colours that mark the density, letting a user step from compound cutting to waxing to a final buff. Two wool pads take the last pass, and the set includes two threaded metal shank adapters and a black backing plate. Pad faces are colour coded so cutting, polishing and finishing grades stay apart on the shelf. Supplied 22 pieces per set, minimum order two sets.",
+        "specs": [
+            ["Pieces", "22"],
+            ["Pad Diameter", "3 inch"],
+            ["Pad Types", "Sponge (Flat, Wave, Orange-Peel), Wool"],
+            ["Mounting", "Self-Adhesive Hook and Loop"],
+            ["Includes", "2 Shank Adapters, 1 Backing Plate"],
+            ["Application", "Paint, Gelcoat, Metal, Plastic Polishing"]
+        ],
+        "points": [
+            "22-piece set with flat, wave and orange-peel sponge pads",
+            "Wool pads for the final buffing pass",
+            "Self-adhesive pads swap quickly on the backing plate",
+            "Two threaded shank adapters for drill and polisher chucks"
+        ],
+        "related": [
+            "dual-action-car-polisher-700w",
+            "cordless-polisher-12v-125mm",
+            "12-piece-router-bit-set-1-4-inch-shank"
+        ],
+    },
 ]
 RELATED_INDEX = {p["slug"]: p for p in PRODUCTS}
