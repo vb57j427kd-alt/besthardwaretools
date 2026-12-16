@@ -19134,5 +19134,305 @@ PRODUCTS = [
             "12-piece-router-bit-set-1-4-inch-shank"
         ],
     },
+    {
+        "slug": "61-piece-socket-and-ratchet-tool-kit",
+        "cat": "hand-tools",
+        "name": "61-Piece Socket and Ratchet Tool Kit with Case",
+        "badge": "Bestseller",
+        "price": "$21.13 - $31.69 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/61-piece-socket-and-ratchet-tool-kit.jpg",
+        "src": "https://detail.1688.com/offer/1096968244715.html",
+        "desc": "A 61-piece tool kit for car repair, engine work, tyre changes and general workshop maintenance, packed in a blow-moulded carry case with a moulded handle. The set is built around two ratchet handles, sockets in several drive sizes, extension bars, a spinner handle and a universal joint for reaching recessed fasteners. A row of combination wrenches covers open-end and ring-end work, and an assortment of screwdriver bits in a holder handles slotted and Phillips screws on trim, brackets and clamps. Chromium vanadium steel throughout gives the sockets and wrenches a bright polished finish that wipes clean of grease. Each tool has its own recessed slot in the case, so a missing socket is visible at a glance and the set travels without rattling loose. Supplied 61 pieces per set in a blow-moulded case, minimum order one set.",
+        "specs": [
+            ["Pieces", "61"],
+            ["Material", "Chrome Vanadium (CR-V) Steel"],
+            ["Contents", "2 Ratchet Handles, Sockets, Combination Wrenches, Extension Bars, Spinner Handle, Bits"],
+            ["Case", "Blow-Moulded Carry Case with Handle"],
+            ["Finish", "Bright Polished Chrome"],
+            ["Application", "Automotive Repair, Engine Work, Tyre Changes"]
+        ],
+        "points": [
+            "61-piece kit in a blow-moulded carry case",
+            "Two ratchet handles with sockets, extensions and a universal joint",
+            "Combination wrenches for open-end and ring-end work",
+            "Screwdriver bits for trim, brackets and clamps"
+        ],
+        "related": [
+            "17-piece-through-hole-ratchet-socket-set",
+            "64-piece-socket-and-ratchet-set",
+            "socket-set-46pc-chrome-vanadium"
+        ],
+    },
+    {
+        "slug": "17-piece-through-hole-ratchet-socket-set",
+        "cat": "hand-tools",
+        "name": "17-Piece Through-Hole Ratchet Socket Set, 10-24 mm (CR-V)",
+        "badge": "Hot",
+        "price": "$18.61 - $27.91 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/17-piece-through-hole-ratchet-socket-set.jpg",
+        "src": "https://detail.1688.com/offer/796967878484.html",
+        "desc": "A 17-piece through-hole socket set for automotive and machine assembly work, built on a pass-through ratchet that lets a long threaded rod, stud or bolt shaft run straight through the head. The ratchet head measures 19 mm across and 190 mm long, with a 3/8 inch square drive on one side and a 1/2 inch square drive on the other, and a 78 mm pass-through extension adds reach in tight spots. Twelve-point sockets in chrome vanadium steel run from 10 mm to 24 mm, covering the common metric fastener range on cars, machinery and bench equipment. A selector lever reverses the ratchet, and the handle is over-moulded with rubber for grip when hands are oily. Everything sits in fitted slots in a blue moulded case measuring 275 x 180 x 60 mm and weighing 1.47 kg.",
+        "specs": [
+            ["Pieces", "17"],
+            ["Socket Range", "10 - 24 mm (12-Point)"],
+            ["Drive", "3/8 inch and 1/2 inch Square"],
+            ["Ratchet Head", "19 mm Diameter, 190 mm Length"],
+            ["Extension Length", "78 mm"],
+            ["Case Size", "275 x 180 x 60 mm, 1.47 kg"]
+        ],
+        "points": [
+            "Through-hole ratchet takes long rods and studs right through the head",
+            "Twelve-point sockets from 10 mm to 24 mm in CR-V steel",
+            "3/8 inch and 1/2 inch square drive on the two sides",
+            "Blue moulded case with fitted slots for every piece"
+        ],
+        "related": [
+            "12-piece-ratchet-combination-wrench-set",
+            "12pc-socket-ratchet-set-crv",
+            "1-2-inch-socket-set"
+        ],
+    },
+    {
+        "slug": "12-piece-ratchet-combination-wrench-set",
+        "cat": "hand-tools",
+        "name": "12-Piece Ratchet Combination Wrench Set, Fixed Head (CR-V)",
+        "badge": "New",
+        "price": "$13.00 - $19.50 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/12-piece-ratchet-combination-wrench-set.jpg",
+        "src": "https://detail.1688.com/offer/945974179640.html",
+        "desc": "A 12-piece ratchet combination wrench set for auto repair, machine maintenance and assembly work, combining an open end for nuts and pipe fittings with a ring end that turns on a ratcheting mechanism. The fixed-head design keeps the box end rigid, so the wrench can be pulled or pushed hard without the head folding, while the ratchet walks a fastener in and out where there is no room to swing a plain wrench. Each wrench is made from chrome vanadium steel and polished to a bright finish that resists rust and wipes clean after greasy work. The twelve spanners step through a range of sizes in one organised tray, so a technician picks the right one without sorting loose tools. Supplied in a black moulded carry case with a red latch, minimum order one set.",
+        "specs": [
+            ["Pieces", "12"],
+            ["Type", "Ratchet Combination Wrench, Fixed Head"],
+            ["Material", "Chrome Vanadium (CR-V) Steel"],
+            ["Ends", "Open End and Ratchet Ring End"],
+            ["Finish", "Bright Polished"],
+            ["Case", "Black Moulded Carry Case, Red Latch"]
+        ],
+        "points": [
+            "Fixed-head ratchet ring stays rigid under load",
+            "Open end plus ratchet ring end on every wrench",
+            "Twelve spanners in graduated sizes in one tray",
+            "Chrome vanadium steel with a bright polished finish"
+        ],
+        "related": [
+            "27-piece-magnetic-screwdriver-bit-set",
+            "15pc-swivel-ratchet-wrench-set",
+            "7-piece-flexible-ratcheting-wrench-set"
+        ],
+    },
+    {
+        "slug": "27-piece-magnetic-screwdriver-bit-set",
+        "cat": "hand-tools",
+        "name": "27-Piece Magnetic Screwdriver Bit Set (Carbon Steel, Black Case)",
+        "badge": "New",
+        "price": "$3.50 - $5.24 /set",
+        "moq": "MOQ 2 sets",
+        "img": "/images/27-piece-magnetic-screwdriver-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/1015499965444.html",
+        "desc": "A 27-piece screwdriver bit set for cordless drills, impact drivers and hand bit holders, packed in a slim black moulded case that fits a toolbox drawer. Bits are carbon steel with a magnetic shaft that holds the screw steady on the tip, which matters when driving self-tapping screws one-handed or working overhead. The selection covers 25 mm Phillips, hex and Torx bits, 50 mm impact Phillips bits for deeper reach, and long 100 mm Phillips, Torx and slotted bits for recessed fittings. The case also carries socket bits in 8, 9 and 10 mm, a 65 mm magnetic bit holder, a 60 mm magnetic extension rod, a double-ended Phillips bit and a 50 mm hole saw with its arbor for cutting thin panel material. Weight 0.4 kg, minimum order two sets.",
+        "specs": [
+            ["Pieces", "27"],
+            ["Bit Material", "Carbon Steel"],
+            ["Bit Sizes", "25 mm Phillips, Hex, Torx; 50 mm Impact Phillips; 100 mm Phillips, Torx, Slotted"],
+            ["Socket Bits", "8, 9, 10 mm"],
+            ["Accessories", "Magnetic Bit Holder, Extension Rod, 50 mm Hole Saw with Arbor"],
+            ["Weight", "0.4 kg"]
+        ],
+        "points": [
+            "Magnetic tips hold screws steady on the bit",
+            "Short 25 mm bits plus 50 mm impact and 100 mm long-reach bits",
+            "Socket bits in 8, 9 and 10 mm included",
+            "Slim black moulded case with a hole saw and arbor"
+        ],
+        "related": [
+            "105-piece-household-tool-kit",
+            "40-piece-star-bit-socket-set",
+            "hex-bit-socket-set-1-2-inch"
+        ],
+    },
+    {
+        "slug": "105-piece-household-tool-kit",
+        "cat": "hand-tools",
+        "name": "105-Piece Household Tool Kit with Case",
+        "badge": "Bestseller",
+        "price": "$3.17 - $4.75 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/105-piece-household-tool-kit.jpg",
+        "src": "https://detail.1688.com/offer/803059569149.html",
+        "desc": "A 105-piece household tool kit for furniture assembly, wall fixing, appliance checks and everyday repairs, packed in a black moulded PE case with latches and recessed slots for each tool. The kit covers the jobs a home or small shop meets most: a claw hammer and combination pliers, screwdrivers in Phillips and slotted tips with a set of precision bits, a utility knife, a voltage tester pen, a tape measure, a hand saw and a roll of PVC tape. Nine sockets from 5 mm to 13 mm plus hex keys from 1.5 mm to 5.6 mm handle nuts, bolts and flat-pack fittings, and a small compartment box keeps screws and wall plugs together. Tools sit in moulded recesses so an empty slot shows at once. Supplied 105 pieces per set, minimum order one set.",
+        "specs": [
+            ["Pieces", "105"],
+            ["Sockets", "9 Pieces, 5 - 13 mm"],
+            ["Hex Keys", "1.5 - 5.6 mm"],
+            ["Hand Tools", "Claw Hammer, Pliers, Screwdrivers, Utility Knife, Voltage Tester Pen, Tape Measure, Hand Saw"],
+            ["Consumables", "PVC Tape, Fastener Compartment Box"],
+            ["Case", "Moulded PE Case with Latches"]
+        ],
+        "points": [
+            "105 pieces covering hammer, pliers, screwdrivers, knife and tape measure",
+            "Nine sockets from 5 mm to 13 mm and hex keys from 1.5 mm to 5.6 mm",
+            "Voltage tester pen and PVC tape for simple electrical checks",
+            "Moulded PE case with latches and a slot for every tool"
+        ],
+        "related": [
+            "61-piece-socket-and-ratchet-tool-kit",
+            "t-handle-socket-wrench-set",
+            "10-piece-socket-rail-set"
+        ],
+    },
+    {
+        "slug": "111-piece-drill-bit-and-screwdriver-bit-set",
+        "cat": "power-tools",
+        "name": "111-Piece Drill Bit and Screwdriver Bit Set with Case",
+        "badge": "Bestseller",
+        "price": "$8.94 - $13.40 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/111-piece-drill-bit-and-screwdriver-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/985761849172.html",
+        "desc": "A 111-piece drill and driver bit set for building work, woodwork, repairs and DIY, packed in a black blow-moulded case that opens flat on a bench. The set brings twist drill bits for metal and plastic, masonry bits for brick and concrete, wood bits and spade bits for joists and boards, plus a large bank of screwdriver bits in Phillips, hex and Torx patterns. Socket bits and a magnetic bit holder let the same drill switch between drilling and driving without swapping chucks, and a set of hole saws covers round cut-outs for pipes, cables and downlights. Every piece has its own moulded position, so sizes stay sorted and missing pieces are easy to spot. The case latches shut for transport between jobs. Supplied 111 pieces per set, minimum order one set.",
+        "specs": [
+            ["Pieces", "111"],
+            ["Includes", "Twist Drill Bits, Masonry Bits, Wood Bits, Spade Bits, Hole Saws"],
+            ["Screwdriver Bits", "Phillips, Hex, Torx"],
+            ["Accessories", "Socket Bits, Magnetic Bit Holder"],
+            ["Case", "Black Blow-Moulded Case"],
+            ["Application", "Building, Woodwork, Repairs, DIY"]
+        ],
+        "points": [
+            "111 pieces covering twist, masonry, wood and spade bits",
+            "Large bank of Phillips, hex and Torx screwdriver bits",
+            "Socket bits and magnetic bit holder for driving",
+            "Blow-moulded case opens flat with a slot for every piece"
+        ],
+        "related": [
+            "10-piece-bi-metal-hole-saw-set",
+            "99-piece-titanium-drill-bit-set",
+            "60-piece-number-drill-bit-set"
+        ],
+    },
+    {
+        "slug": "10-piece-bi-metal-hole-saw-set",
+        "cat": "power-tools",
+        "name": "10-Piece Bi-Metal Hole Saw Set, 19-57 mm",
+        "badge": "Hot",
+        "price": "$6.30 - $9.46 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/10-piece-bi-metal-hole-saw-set.jpg",
+        "src": "https://detail.1688.com/offer/955137458760.html",
+        "desc": "A 10-piece bi-metal hole saw set for cutting clean round holes in timber, MDF, thin PVC sheet, plasterboard and thin metal. Each saw cup is made from M42 high speed steel bi-metal strip welded to a tough body, with hardened teeth that stay sharp through hardwood and sheet metal without chipping. Six diameters are included, 19, 22, 29, 38, 44 and 57 mm, covering pipe runs, downlights, cable grommets and lock bodies. Two arbors, A2 and A4, with centre pilot drills locate the saw on the marked centre and clear chips through the side slots as the cut deepens. The saws, arbors and pilot drills sit in a grey moulded case with yellow latches, weighing 990 g. Supplied 10 pieces per set, minimum order one set.",
+        "specs": [
+            ["Pieces", "10"],
+            ["Diameters", "19, 22, 29, 38, 44, 57 mm"],
+            ["Blade Material", "M42 High Speed Steel Bi-Metal"],
+            ["Arbors", "A2 and A4 with Centre Pilot Drills"],
+            ["Suitable Materials", "Timber, MDF, Thin PVC, Plasterboard, Thin Metal"],
+            ["Case", "Grey Moulded Case, Yellow Latches, 990 g"]
+        ],
+        "points": [
+            "Six diameters from 19 mm to 57 mm in one case",
+            "M42 high speed steel bi-metal cups for wood and sheet metal",
+            "A2 and A4 arbors with centre pilot drills",
+            "Grey moulded case with yellow latches, 990 g total"
+        ],
+        "related": [
+            "3-piece-step-drill-bit-set",
+            "20pc-bi-metal-hole-saw-set",
+            "10-piece-diamond-glass-hole-saw-set"
+        ],
+    },
+    {
+        "slug": "3-piece-step-drill-bit-set",
+        "cat": "power-tools",
+        "name": "3-Piece Step Drill Bit Set, 4-Spiral Flute (HSS-Co)",
+        "badge": "New",
+        "price": "$2.11 - $3.17 /set",
+        "moq": "MOQ 10 sets",
+        "img": "/images/3-piece-step-drill-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/1015884792636.html",
+        "desc": "A 3-piece step drill bit set for enlarging and deburring holes in sheet metal, thin plate and plastic with a cordless drill. Each bit carries four spiral flutes cut in HSS-Co high speed steel, which pulls chips out of the hole instead of packing them, so the cut runs cooler and the steps stay crisp. The stepped cones drill a series of graduated diameters in one pass, letting a user open a hole to the exact size a cable gland, rivet nut or bolt needs without changing bits. The three bits cover different size ranges: overall lengths are 82.2 mm, 74.5 mm and 72 mm, each on a 6.35 mm hex shank that grips in a three-jaw chuck or a quick-change holder. Size markings are engraved in inches along every step. Supplied 3 pieces per set in a bag, minimum order ten sets.",
+        "specs": [
+            ["Pieces", "3"],
+            ["Material", "HSS-Co High Speed Steel"],
+            ["Flutes", "4 Spiral Flutes"],
+            ["Overall Lengths", "82.2 mm, 74.5 mm, 72 mm"],
+            ["Shank", "6.35 mm Hex"],
+            ["Suitable Materials", "Sheet Metal, Thin Plate, Plastic"]
+        ],
+        "points": [
+            "Four spiral flutes clear chips for a cooler cut",
+            "Graduated steps open a hole to size in one pass",
+            "Three bits for different diameter ranges in one bag",
+            "6.35 mm hex shank fits drill chucks and quick-change holders"
+        ],
+        "related": [
+            "50-piece-cut-off-wheel-set",
+            "wood-hole-saw-set",
+            "99-piece-titanium-drill-bit-set"
+        ],
+    },
+    {
+        "slug": "50-piece-cut-off-wheel-set",
+        "cat": "power-tools",
+        "name": "50-Piece Cut-Off Wheel Set, 107 mm (for 100 mm Angle Grinders)",
+        "badge": "Hot",
+        "price": "$2.27 - $3.41 /set",
+        "moq": "MOQ 1 box",
+        "img": "/images/50-piece-cut-off-wheel-set.jpg",
+        "src": "https://detail.1688.com/offer/921940000623.html",
+        "desc": "A 50-piece cut-off wheel set for 100 mm angle grinders, for slicing bar stock, tube, angle iron, stainless sheet and bolts on site or in the workshop. Each wheel measures 107 x 1.2 x 16 mm and is built with a double reinforced fibreglass mesh that holds the disc together under side load, so a thin 1.2 mm cut stays straight and clean without shattering. The 16 mm bore centres on standard grinder spindles, and the pack includes a matched pair of clamping flanges, upper and lower, to seat the wheel squarely on the spindle. Thin wheels like these suit cutting rather than grinding, leaving a narrow kerf that saves material and needs little clean-up. Wheels come 50 to a box, minimum order one box.",
+        "specs": [
+            ["Pieces", "50"],
+            ["Wheel Size", "107 x 1.2 x 16 mm"],
+            ["Reinforcement", "Double Reinforced Fibreglass Mesh"],
+            ["Fits", "100 mm Angle Grinders"],
+            ["Includes", "1 Pair of Clamping Flanges (Upper and Lower)"],
+            ["Application", "Metal and Stainless Steel Cutting"]
+        ],
+        "points": [
+            "Fifty 107 mm discs in one box with a pair of clamping flanges",
+            "Double reinforced fibreglass mesh for stability in thin cuts",
+            "1.2 mm wheel leaves a narrow kerf and little clean-up",
+            "16 mm bore fits standard 100 mm angle grinder spindles"
+        ],
+        "related": [
+            "16-piece-mixed-drill-bit-set",
+            "5-piece-wood-carving-disc-set",
+            "22-piece-polishing-pad-set"
+        ],
+    },
+    {
+        "slug": "16-piece-mixed-drill-bit-set",
+        "cat": "power-tools",
+        "name": "16-Piece Mixed Drill Bit Set (HSS Twist, Masonry, Wood)",
+        "badge": "Hot",
+        "price": "$1.95 - $2.93 /set",
+        "moq": "MOQ 30 sets",
+        "img": "/images/16-piece-mixed-drill-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/977152001219.html",
+        "desc": "A 16-piece mixed drill bit set that covers the three materials a fitter meets on one job: metal, masonry and timber. The HSS twist bits come in titanium-coated gold finish in 2, 3, 4, 5, 6 and 8 mm, for steel, copper, aluminium and plastic. The masonry bits, in 4, 5, 6, 8 and 10 mm, have a sand-blasted finish and a reinforced tip for brick, block and light concrete. The wood bits, also 4, 5, 6, 8 and 10 mm, have a sharp centre point and clean-cutting spur for boards, softwood and plywood. Spiral flutes on every bit clear chips quickly so the drill keeps cutting instead of polishing the hole. The set sits in a red moulded index case with each size marked in its slot, and the bits fit cordless drills, corded drills and drills with a keyed chuck. Supplied 16 pieces per set, minimum order 30 sets.",
+        "specs": [
+            ["Pieces", "16"],
+            ["HSS Twist Bits", "2, 3, 4, 5, 6, 8 mm, Titanium Coated"],
+            ["Masonry Bits", "4, 5, 6, 8, 10 mm"],
+            ["Wood Bits", "4, 5, 6, 8, 10 mm"],
+            ["Tip Treatment", "Sand-Blasted Masonry, Spur Point Wood"],
+            ["Case", "Red Moulded Index Case"]
+        ],
+        "points": [
+            "One case for metal, masonry and wood drilling",
+            "Titanium-coated HSS twist bits from 2 mm to 8 mm",
+            "Sand-blasted masonry bits up to 10 mm for brick and block",
+            "Red index case marks each size in its own slot"
+        ],
+        "related": [
+            "111-piece-drill-bit-and-screwdriver-bit-set",
+            "100-piece-drill-and-hole-saw-set",
+            "99-piece-titanium-drill-bit-set"
+        ],
+    },
 ]
 RELATED_INDEX = {p["slug"]: p for p in PRODUCTS}
