@@ -19696,7 +19696,7 @@ PRODUCTS = [
         "cat": "power-tools",
         "name": "276-Piece Rotary Tool Accessory Kit with Diamond Burrs",
         "badge": "New",
-        "price": "$8.12 - $12.19 /set",
+        "price": "$8.13 - $12.19 /set",
         "moq": "MOQ 1 set",
         "img": "/images/276-piece-rotary-tool-accessory-kit.jpg",
         "src": "https://detail.1688.com/offer/966601558094.html",
