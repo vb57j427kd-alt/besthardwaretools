@@ -19511,5 +19511,305 @@ PRODUCTS = [
             "99-piece-titanium-drill-bit-set"
         ],
     },
+    {
+        "slug": "5-piece-s-shape-box-end-wrench-set",
+        "cat": "hand-tools",
+        "name": "5-Piece S-Shape Double Box End Wrench Set, 10-19 mm (CR-V)",
+        "badge": "Bestseller",
+        "price": "$7.31 - $10.97 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/5-piece-s-shape-box-end-wrench-set.jpg",
+        "src": "https://detail.1688.com/offer/827085537229.html",
+        "desc": "A five-piece set of S-shaped double box end wrenches for nuts and bolts that sit below a pipe, behind a bracket or beside a panel where a straight wrench cannot swing. Each wrench is forged from chrome vanadium steel and polished to a bright chrome finish that wipes clean and resists rust in a toolbox. Both ends are 12-point rings, so the wrench grips a hex nut on all six flats instead of two and will not round a tight fastener. The S bend offsets the two rings, giving the handle clearance over obstructions while keeping the turning force on the bolt. Sizes run 10x11, 12x13, 14x15, 16x17 and 18x19 mm, covering the small and medium fasteners found on engines, pipework and machinery. The set suits automotive repair, plant maintenance and workshop tool kits, and is supplied five wrenches per set.",
+        "specs": [
+            ["Pieces", "5"],
+            ["Sizes", "10x11, 12x13, 14x15, 16x17, 18x19 mm"],
+            ["Type", "S-Shape Double Box End (Ring Spanner)"],
+            ["Ends", "12-Point Box Ends, Both Ends"],
+            ["Material", "Chrome Vanadium Steel"],
+            ["Finish", "Polished Chrome"]
+        ],
+        "points": [
+            "S bend clears pipes, brackets and panels that block a straight wrench",
+            "12-point box ends grip all six flats of a hex nut without rounding corners",
+            "Chrome vanadium steel with polished chrome finish for workshop corrosion resistance",
+            "Five sizes from 10x11 mm to 18x19 mm cover small and medium fasteners"
+        ],
+        "related": [
+            "11-piece-vde-insulated-screwdriver-set",
+            "mirror-combination-wrench-set-8pc",
+            "14pc-combination-wrench-set-8-24mm"
+        ],
+    },
+    {
+        "slug": "11-piece-vde-insulated-screwdriver-set",
+        "cat": "hand-tools",
+        "name": "11-Piece VDE Insulated Screwdriver Set (Slotted, Phillips, PZ, Torx)",
+        "badge": "Hot",
+        "price": "$7.31 - $10.97 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/11-piece-vde-insulated-screwdriver-set.jpg",
+        "src": "https://detail.1688.com/offer/772179427695.html",
+        "desc": "An eleven-piece insulated screwdriver set for work on live panels, junction boxes and equipment where an accidental slip would be costly. Each driver has a CRV55 carbon steel blade and a two-tone yellow and black handle moulded in one piece with insulating material, leaving only the tip bare. The set covers the profiles an electrician reaches for first: slotted, Phillips and PZ sizes in long and short shafts, plus Torx heads for terminal screws. Long shafts reach recessed terminals in consumer units and terminal blocks, while the shorter drivers give control inside tight enclosures. Handles are shaped to sit in the palm and turn without slipping, and the flat sides stop the driver rolling off a workbench. Applications include switchgear, control cabinets, appliances and vehicle electrical work. Supplied eleven pieces per set.",
+        "specs": [
+            ["Pieces", "11"],
+            ["Insulation", "VDE Style Insulated Shafts and Handles"],
+            ["Blade Material", "CRV55 Carbon Steel"],
+            ["Profiles", "Slotted, Phillips, PZ and Torx"],
+            ["Shaft Lengths", "Long and Short (T20 x 100 mm, PZ2 x 100 mm shown)"],
+            ["Weight", "0.60 kg per Set"]
+        ],
+        "points": [
+            "Insulated shafts and handles leave only the tip exposed for electrical work",
+            "Long and short shafts cover recessed terminals and tight enclosures",
+            "CRV55 carbon steel blades with a hardened working tip",
+            "Flat-sided handle stops the driver rolling across the bench"
+        ],
+        "related": [
+            "38-in-1-ratchet-screwdriver-set",
+            "insulated-screwdriver-set-5pc",
+            "9-inch-chrome-vanadium-combination-pliers"
+        ],
+    },
+    {
+        "slug": "38-in-1-ratchet-screwdriver-set",
+        "cat": "hand-tools",
+        "name": "38-in-1 Ratchet Screwdriver Set with Flexible Shaft (CR-V)",
+        "badge": "New",
+        "price": "$7.48 - $11.21 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/38-in-1-ratchet-screwdriver-set.jpg",
+        "src": "https://detail.1688.com/offer/1064662463685.html",
+        "desc": "A 38-in-1 ratchet screwdriver set that packs a bit driver, a socket rail and a flexible shaft into one moulded case. The chrome vanadium steel bits cover the profiles that turn up on appliances, vehicles and furniture: hex, Phillips, PZ, Torx, slotted and square drive, seated in orange rails that mark the size beside each bit. The ratchet handle switches direction with a collar and is listed at a maximum torque of 120 N m, so a stubborn screw can be worked back and forth without lifting the tip out of the head. A second handle flips through 90 degrees for extra leverage, and the flexible shaft bends into gaps behind panels and under dashboards. A universal joint and the socket rail take on the nut-driving jobs. The rubber-coated aluminium handle grips firmly in a workshop. Supplied 38 functions per set, 738 to 783 g.",
+        "specs": [
+            ["Pieces", "38-in-1 Combination Set"],
+            ["Bit Material", "Chrome Vanadium Steel"],
+            ["Drive", "Ratchet Handle, Forward and Reverse"],
+            ["Handle", "Rubber-Coated Aluminium, 90 Degree Folding"],
+            ["Max Torque", "120 N m"],
+            ["Contents", "Bit Rails, Socket Rail, Universal Joint, Flexible Shaft"]
+        ],
+        "points": [
+            "38-in-1 kit combines bit driver, socket rail and flexible shaft in one case",
+            "Ratchet action turns a screw back and forth without lifting the tip",
+            "90 degree folding handle adds leverage on tight fasteners",
+            "CR-V steel bits with the size marked beside each slot"
+        ],
+        "related": [
+            "17-piece-carbon-steel-file-set",
+            "24-in-1-ratchet-screwdriver-set",
+            "43pc-magnetic-screwdriver-set"
+        ],
+    },
+    {
+        "slug": "17-piece-carbon-steel-file-set",
+        "cat": "hand-tools",
+        "name": "17-Piece Carbon Steel File Set with Roll Bag",
+        "badge": "Hot",
+        "price": "$4.55 - $6.83 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/17-piece-carbon-steel-file-set.jpg",
+        "src": "https://detail.1688.com/offer/871394571239.html",
+        "desc": "A seventeen-piece file set in a zippered roll bag: four large files for bench work, twelve small needle files for shaping and deburring tight spots, and one wire brush for cleaning the teeth. The files are cut from high carbon steel and dressed with double-cut teeth, which remove material faster than a single cut and leave a smoother surface for a second pass. The large files have dipped rubber grips, so they stay in the hand when pressure is applied; the needle files take slim handles that fit between the fingers. The large files handle draw filing on flats and edges, while the needle files reach slots, internal corners and small cutouts. Typical jobs include deburring cut metal, dressing keyways and slots, tool maintenance and woodwork detailing. Supplied 17 pieces in a roll bag that hangs open on the bench.",
+        "specs": [
+            ["Pieces", "17 (4 Large Files, 12 Needle Files, 1 Wire Brush)"],
+            ["Large File Length", "200 mm (8 inch)"],
+            ["Material", "High Carbon Steel"],
+            ["Cut", "Double-Cut Teeth"],
+            ["Handles", "Dipped Rubber Grip on Large Files"],
+            ["Storage", "Zippered Roll Bag"]
+        ],
+        "points": [
+            "Four 8 inch files plus twelve needle files and a wire brush in one roll",
+            "Double-cut high carbon steel teeth cut fast and clean",
+            "Dipped rubber handles stay firm under filing pressure",
+            "Zippered roll bag hangs open with a pocket for every file"
+        ],
+        "related": [
+            "21-piece-magnetic-socket-bit-set",
+            "diamond-file-set-10-pcs",
+            "wood-rasp-set-6-piece-180mm"
+        ],
+    },
+    {
+        "slug": "21-piece-magnetic-socket-bit-set",
+        "cat": "hand-tools",
+        "name": "21-Piece Magnetic Socket Bit Set, Metric and Imperial, 150 mm",
+        "badge": "Bestseller",
+        "price": "$7.96 - $11.94 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/21-piece-magnetic-socket-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/994684302605.html",
+        "desc": "A twenty-one-piece socket bit set that covers both metric and imperial nuts in one moulded case, so a fastener can be driven from a cordless drill, an impact driver or a bit holder without hunting for the other rail. The sockets are forged from chrome vanadium steel and heat treated for torque work. Each socket carries a magnet in the base that grabs the nut or bolt head, which keeps it on the tool when working overhead or inside a frame. The bits run 150 mm long, giving enough reach to clear a panel or bracket and keep fingers away from the work. Size marks sit on the rails and on each socket. Applications include machinery assembly, furniture builds, vehicle service and general maintenance. The set weighs about 2 kg in its plastic box. Supplied 21 pieces per set.",
+        "specs": [
+            ["Pieces", "21"],
+            ["Sizes", "Metric and Imperial"],
+            ["Material", "Chrome Vanadium Steel"],
+            ["Overall Length", "150 mm"],
+            ["Feature", "Magnetic Socket Base Holds Nuts and Bolts"],
+            ["Storage", "Moulded Plastic Case"]
+        ],
+        "points": [
+            "Metric and imperial sockets in one case cover both fastener standards",
+            "Magnet in each socket holds the nut or bolt for one-handed work",
+            "150 mm length clears brackets and panels on power tools",
+            "Chrome vanadium steel sockets in a moulded carry case"
+        ],
+        "related": [
+            "5-piece-s-shape-box-end-wrench-set",
+            "40-piece-star-bit-socket-set",
+            "hex-bit-socket-set-1-2-inch"
+        ],
+    },
+    {
+        "slug": "8-piece-four-flute-wood-drill-bit-set",
+        "cat": "power-tools",
+        "name": "8-Piece Four-Flute Wood Drill Bit Set, 10-25 mm",
+        "badge": "Hot",
+        "price": "$5.36 - $8.04 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/8-piece-four-flute-wood-drill-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/980167760090.html",
+        "desc": "An eight-piece set of four-flute wood drill bits for cutting clean, accurate holes through hardwood for door locks, drawer pulls, cable runs and dowels. Each bit carries a centre point and rim lips that score the edge before the cutters lift the waste, so the hole starts on the mark and the entry face stays crisp instead of splintering. Four cutting edges and four flutes clear chips out of the bore quickly, which lets the bit keep cutting at speed and leaves a smooth hole wall. The 165 mm overall length gives depth for thick stiles and laminated panels. Diameters run 10, 12, 14, 16, 18, 20, 22 and 25 mm, marked on both the metric and imperial scale. Shanks fit hand drills, bench drills and cordless drills. Applications include lock mortises, drawer boxes, cable grommets and general joinery. Supplied eight bits per set.",
+        "specs": [
+            ["Pieces", "8"],
+            ["Diameters", "10, 12, 14, 16, 18, 20, 22, 25 mm"],
+            ["Overall Length", "165 mm"],
+            ["Flutes", "4 Flutes, 4 Cutting Edges"],
+            ["Material", "Alloy Steel"],
+            ["Fits", "Hand Drill, Bench Drill, Cordless Drill"]
+        ],
+        "points": [
+            "Four-edge, four-flute design clears chips fast and leaves a smooth bore",
+            "Centre point and rim lips start the hole on the mark without wander",
+            "Sizes from 10 mm to 25 mm for door locks, drawers and cable runs",
+            "165 mm long for deep cuts through thick hardwood"
+        ],
+        "related": [
+            "276-piece-rotary-tool-accessory-kit",
+            "wood-hole-saw-set",
+            "99-piece-titanium-drill-bit-set"
+        ],
+    },
+    {
+        "slug": "276-piece-rotary-tool-accessory-kit",
+        "cat": "power-tools",
+        "name": "276-Piece Rotary Tool Accessory Kit with Diamond Burrs",
+        "badge": "New",
+        "price": "$8.12 - $12.19 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/276-piece-rotary-tool-accessory-kit.jpg",
+        "src": "https://detail.1688.com/offer/966601558094.html",
+        "desc": "A 276-piece rotary tool accessory kit in a two-layer carry case that covers cutting, grinding, sanding, polishing and brushing from one box. The top tray holds diamond coated burrs in pointed, ball and cylinder shapes, rubber mounted grinding points and small brushes, each on a 3 mm shank for rotary tools and die grinders. The lower tray carries cut-off discs with mandrels, flap wheels, sanding drums and sleeves, felt polishing wheels and a collet set with a wrench for changing heads. Diamond coated burrs shape hardened steel, glass, ceramic and stone, while the rubber wheels, oil stones and sanding drums handle wood, plastic and softer metals. Cut-off discs are for parting bolts, tube and sheet in tight spaces. Every accessory sits in an indexed slot so the kit stays organised between jobs. Applications include model making, craft and jewellery work, workshop repairs and light fabrication. Supplied 276 pieces per set.",
+        "specs": [
+            ["Pieces", "276"],
+            ["Shank", "3 mm for Rotary Tools and Die Grinders"],
+            ["Diamond Burrs", "12 Types"],
+            ["Includes", "Cut-Off Discs, Rubber Grinding Wheels, Oil Stones, Sanding Drums, Brushes, Collets, Wrench"],
+            ["Key Material", "Tungsten Carbide Alloy"],
+            ["Storage", "Two-Layer Carry Case"]
+        ],
+        "points": [
+            "276 pieces cover cutting, grinding, sanding, polishing and brushing",
+            "Diamond coated burrs in 12 shapes for hardened steel, glass and ceramic",
+            "Cut-off discs, rubber wheels, oil stones and brushes in indexed slots",
+            "3 mm shanks fit rotary tools and die grinders"
+        ],
+        "related": [
+            "8-piece-cotton-buffing-wheel-set",
+            "8-piece-four-flute-wood-drill-bit-set",
+            "22-piece-polishing-pad-set"
+        ],
+    },
+    {
+        "slug": "8-piece-cotton-buffing-wheel-set",
+        "cat": "power-tools",
+        "name": "8-Piece 8 Inch Cotton Buffing Wheel Set with Polishing Compound",
+        "badge": "Bestseller",
+        "price": "$14.30 - $21.45 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/8-piece-cotton-buffing-wheel-set.jpg",
+        "src": "https://detail.1688.com/offer/796251414599.html",
+        "desc": "An eight-piece polishing set built around four 8 inch pleated cotton buffing wheels, each mounted on its own metal flange so the wheel spins true when it is tied onto a bench polisher or drill spindle. The pleats fold the cloth back on itself, which holds compound in the folds and keeps a fresh cloth face meeting the work as the wheel turns. Wheel colours mark the cloth grades in the set, so the operator can keep cutting wheels and finishing wheels apart on the bench. Four polishing compound bars are packed in the box for the cutting and colour stages on steel, stainless steel, aluminium and brass. The set is aimed at metal polishing work: wheel rims, exhaust pipes, dies, tooling, brass fittings and workshop restoration, and the same wheels finish wood and plastic. The complete set weighs about 2 kg. Supplied eight pieces per set.",
+        "specs": [
+            ["Pieces", "8 (4 Buffing Wheels, 4 Polishing Compound Bars)"],
+            ["Wheel Diameter", "8 inch"],
+            ["Wheel Material", "Cotton Cloth, Pleated"],
+            ["Abrasive", "Feather Cloth"],
+            ["Hardness Grade", "K"],
+            ["Net Weight", "2 kg"]
+        ],
+        "points": [
+            "Four 8 inch pleated cotton wheels on metal flanges spin true on a polisher",
+            "Pleats hold compound and bring a fresh cloth face to the work",
+            "Four polishing compound bars in one box for cutting and colour stages",
+            "For steel, stainless, aluminium, brass and workshop restoration"
+        ],
+        "related": [
+            "100-piece-4-inch-sandpaper-disc-set",
+            "22-piece-polishing-pad-set",
+            "5-piece-wood-carving-disc-set"
+        ],
+    },
+    {
+        "slug": "100-piece-4-inch-sandpaper-disc-set",
+        "cat": "power-tools",
+        "name": "100-Piece 4 Inch Hook and Loop Sandpaper Disc Set with Backing Pad",
+        "badge": "Hot",
+        "price": "$2.44 - $3.66 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/100-piece-4-inch-sandpaper-disc-set.jpg",
+        "src": "https://detail.1688.com/offer/640322069173.html",
+        "desc": "A 100-piece sanding set for 4 inch hook and loop work: one hundred velour-backed discs in sixteen grits from 40 up to 2000, plus a 4 inch backing pad and a 10 mm shank adapter for a drill, angle grinder or polisher. The discs are made with brown fused alumina, electrostatically coated onto a heavy paper backing so the grains stand up and cut evenly, and the velour face presses onto the pad and peels off cleanly when the grit is finished with. The 10-hole pad lines up with the dust holes in the discs for extraction when the tool is connected to a vacuum. The grit range covers the whole job: 40 to 80 to strip and shape, 120 to 320 to prepare, 400 and finer to finish wood, metal, paint and plastic. Typical use is furniture repair, paint preparation and light metal finishing. Supplied 100 discs, one backing pad and one adapter per set.",
+        "specs": [
+            ["Pieces", "100 Discs, 1 Backing Pad, 1 Shank Adapter"],
+            ["Diameter", "100 mm (4 inch)"],
+            ["Grit Range", "40 - 2000 (16 Grades)"],
+            ["Abrasive", "Brown Fused Alumina"],
+            ["Backing", "Velour Hook and Loop"],
+            ["Backing Pad", "10 Holes, 10 mm Shank Adapter"]
+        ],
+        "points": [
+            "100 discs across 16 grits from 40 to 2000 in one box",
+            "Brown fused alumina grains on heavy paper cut evenly",
+            "Hook and loop velour backs peel off the pad in seconds",
+            "10-hole pad and adapter fit drills, angle grinders and polishers"
+        ],
+        "related": [
+            "50-piece-5-inch-sandpaper-disc-set",
+            "22-piece-polishing-pad-set",
+            "drywall-sander-telescopic"
+        ],
+    },
+    {
+        "slug": "50-piece-5-inch-sandpaper-disc-set",
+        "cat": "power-tools",
+        "name": "50-Piece 5 Inch Sandpaper Disc Set with M14 Backing Pad",
+        "badge": "New",
+        "price": "$3.09 - $4.63 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/50-piece-5-inch-sandpaper-disc-set.jpg",
+        "src": "https://detail.1688.com/offer/1042013186471.html",
+        "desc": "A 50-piece sanding kit for 5 inch angle grinders: ten discs in each of five grits, 80, 120, 240, 320 and 600, plus a backing pad with an M14 thread. The discs are made from aluminium oxide abrasive on a hook and loop back, so a disc presses onto the pad and comes off without tools when the grit changes. The pad has a plastic body with a rubber cushion that gives slightly under pressure, which keeps the paper flat on a curved panel and reduces the risk of sanding through an edge. The M14 thread fits 4, 4.5 and 5 inch angle grinders, so one kit serves the grinders already in the van. Typical jobs include removing paint and rust, feathering filler, blending welds and preparing timber and metal for coating. The grits step from coarse stock removal at 80 through to a 600 finish before paint. Supplied 50 discs and one backing pad per set.",
+        "specs": [
+            ["Pieces", "50 Discs, 1 Backing Pad"],
+            ["Grits", "80 / 120 / 240 / 320 / 600 (10 Discs Each)"],
+            ["Diameter", "5 inch"],
+            ["Abrasive", "Aluminium Oxide"],
+            ["Thread", "M14"],
+            ["Fits", "4, 4.5 and 5 inch Angle Grinders"]
+        ],
+        "points": [
+            "Five grits from 80 to 600 cover stock removal through to finishing",
+            "Aluminium oxide discs on hook and loop backing change without tools",
+            "Plastic pad with rubber cushion keeps the paper flat on curves",
+            "M14 thread fits 4, 4.5 and 5 inch angle grinders"
+        ],
+        "related": [
+            "8-piece-four-flute-wood-drill-bit-set",
+            "22-piece-polishing-pad-set",
+            "dual-action-car-polisher-700w"
+        ],
+    },
 ]
 RELATED_INDEX = {p["slug"]: p for p in PRODUCTS}
