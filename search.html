@@ -470,7 +470,7 @@ function srchClose(){var e=srchEs();if(!e.d)return;e.d.hidden=true;if(e.r){e.r.h
 function srchToggle(){var e=srchEs();if(!e.d)return;if(e.d.hidden)srchOpen();else srchClose()}
 document.addEventListener('click',function(ev){var e=srchEs();if(!e.d||e.d.hidden)return;var t=ev.target.closest?ev.target.closest('.srch-tgl'):null;if(t)return;if(!e.d.contains(ev.target))srchClose()});
 </script>
-</body></html>
+
 <script>
 (function(){
 var params=new URLSearchParams(location.search),query=(params.get('q')||'').trim(),grid=document.getElementById('searchGrid'),summary=document.getElementById('searchSummary'),empty=document.getElementById('searchEmpty');

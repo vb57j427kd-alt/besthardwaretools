@@ -838,7 +838,7 @@ def search_results_html():
 <div id="searchGrid" class="grid"></div>
 <div id="searchEmpty" class="sres-none" hidden>No matching products. <a href="/#quote" class="sres-cta">Request a quote &rarr;</a></div>
 </div></section></main>
-{footer()}
+{footer().replace('</body></html>', '')}
 <script>
 (function(){{
 var params=new URLSearchParams(location.search),query=(params.get('q')||'').trim(),grid=document.getElementById('searchGrid'),summary=document.getElementById('searchSummary'),empty=document.getElementById('searchEmpty');
