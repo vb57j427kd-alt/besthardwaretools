@@ -74,7 +74,7 @@ function sHit(h,t){var alts=SYN[t],best=-1,tok=t,p=h.indexOf(t);if(p>=0)best=p;i
 function sRows(){if(!SIDX)return[];if(SIDX.rows)return SIDX.rows;SIDX.rows=SIDX.p.map(function(e){var c=CATN[e[2]]||e[2]||'';return{s:e[0],n:e[1],c:e[2],h:(e[1]+' '+c+' '+(e[2]||'').replace(/-/g,' ')).toLowerCase()}});return SIDX.rows}
 function sRun(q){var toks=sTok(q);if(!toks.length)return[];var rows=sRows(),out=[];for(var i=0;i<rows.length;i++){var r=rows[i],total=0,ok=1;for(var j=0;j<toks.length;j++){var sc=sHit(r.h,toks[j]);if(sc<0){ok=0;break}total+=sc}if(ok)out.push({s:r.s,n:r.n,c:r.c,sc:total-r.n.length*0.2})}out.sort(function(a,b){return b.sc-a.sc});return out}
 function srchInput(){var e=srchEs();if(!e.q||!e.r)return;var q=e.q.value.trim();SQ=q;if(q.length<2){e.r.hidden=true;e.r.innerHTML='';e.q.setAttribute('aria-expanded','false');return}srchLoad(function(){if(SQ===q)srchRender(q)})}
-function srchRender(q){var e=srchEs();if(!e.r)return;var hits=sRun(q),n=hits.length,MAX=8,all=SEXP===q,html='';var cta='<a class="sres-cta" href="/#quote">Request a quote &rarr;</a>';if(SIDX&&SIDX.bad){html='<div class="sres-none"><b>Search is unavailable right now</b><p>Send the part name, size or a photo and we will come back with a price.</p>'+cta+'</div>'}else if(!n){html='<div class="sres-none"><b>No match for &ldquo;'+sEsc(q)+'&rdquo;</b><p>We source to drawing and sample - send the part name, size or a photo and we will quote it.</p>'+cta+'</div>'}else{for(var i=0;i<(all||n<MAX?n:MAX);i++){var r=hits[i];html+='<a class="sres" id="srchO'+i+'" role="option" aria-selected="false" href="/products/'+r.s+'.html"><img src="/images/'+r.s+'.jpg" alt="" width="44" height="44" loading="lazy"><span><b>'+sEsc(r.n)+'</b><i>'+sEsc(CATN[r.c]||r.c||'')+'</i></span></a>'}if(n>MAX)html+=all?'<div class="sres-more">Showing all '+n+' matches.</div>':'<div class="sres-more sres-sticky"><button type="button" class="sres-all" onclick="srchAll(event)">View all '+n+' results</button><span>Showing '+MAX+' of '+n+' matches - add a size, material or finish to narrow it down.</span></div>'}e.r.innerHTML=html;e.r.hidden=false;e.q.setAttribute('aria-expanded','true');SACT=-1;if(STIM)clearTimeout(STIM);STIM=setTimeout(function(){if(window.gtag&&SQ===q)gtag('event','search',{search_term:q,results:n})},900)}
+function srchRender(q){var e=srchEs();if(!e.r)return;var hits=sRun(q),n=hits.length,MAX=8,all=SEXP===q,html='';var cta='<a class="sres-cta" href="/#quote">Request a quote &rarr;</a>';if(SIDX&&SIDX.bad){html='<div class="sres-none"><b>Search is unavailable right now</b><p>Send the part name, size or a photo and we will come back with a price.</p>'+cta+'</div>'}else if(!n){html='<div class="sres-none"><b>No match for &ldquo;'+sEsc(q)+'&rdquo;</b><p>We source to drawing and sample - send the part name, size or a photo and we will quote it.</p>'+cta+'</div>'}else{for(var i=0;i<(all||n<MAX?n:MAX);i++){var r=hits[i];html+='<a class="sres" id="srchO'+i+'" role="option" aria-selected="false" href="/products/'+r.s+'.html"><img src="/images/'+r.s+'.jpg" alt="" width="44" height="44" loading="lazy"><span><b>'+sEsc(r.n)+'</b><i>'+sEsc(CATN[r.c]||r.c||'')+'</i></span></a>'}if(n>MAX)html+=all?'<div class="sres-more"><a class="sres-more-link" href="/search.html?q='+encodeURIComponent(q)+'">Showing all '+n+' matches &rarr; Open results page</a></div>':'<div class="sres-more sres-sticky"><button type="button" class="sres-all" onclick="srchAll(event)">View all '+n+' results</button><span>Showing '+MAX+' of '+n+' matches - add a size, material or finish to narrow it down.</span></div>'}e.r.innerHTML=html;e.r.hidden=false;e.q.setAttribute('aria-expanded','true');SACT=-1;if(STIM)clearTimeout(STIM);STIM=setTimeout(function(){if(window.gtag&&SQ===q)gtag('event','search',{search_term:q,results:n})},900)}
 function srchAll(ev){if(ev&&ev.stopPropagation)ev.stopPropagation();var e=srchEs();if(!e.q||!SQ)return;SEXP=SQ;srchRender(SQ);if(e.q.focus){try{e.q.focus()}catch(x){}}}
 function srchKey(ev){var e=srchEs(),items=e.r?e.r.querySelectorAll('.sres'):[];if(ev.key==='Escape'){srchClose();return}if(ev.key==='ArrowDown'||ev.key==='ArrowUp'){if(!items.length)return;ev.preventDefault();SACT=ev.key==='ArrowDown'?Math.min(SACT+1,items.length-1):Math.max(SACT-1,0);for(var i=0;i<items.length;i++){items[i].className='sres'+(i===SACT?' on':'');items[i].setAttribute('aria-selected',i===SACT?'true':'false')}e.q.setAttribute('aria-activedescendant','srchO'+SACT);return}if(ev.key==='Enter'){if(SACT>=0&&items[SACT]){ev.preventDefault();location.href=items[SACT].getAttribute('href')}else if(items.length){ev.preventDefault();location.href=items[0].getAttribute('href')}}}
 function srchOpen(){var e=srchEs();if(!e.d)return;document.body.classList.remove('nav-open');document.body.style.overflow='';e.d.hidden=false;if(e.t)e.t.setAttribute('aria-expanded','true');if(e.q){e.q.focus();srchInput()}}
@@ -821,6 +821,36 @@ def search_index():
     }, ensure_ascii=False, separators=(",", ":"))
 
 
+def search_results_html():
+    """Standalone product grid for full-text search, driven by the same client index as the header."""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search products | Best Hardware Tools</title>
+<meta name="robots" content="noindex, follow">
+<style>{CSS}</style>
+</head>
+<body>
+{nav()}
+<main><section><div class="wrap">
+<div class="sec-head"><div><h1>Search results</h1><p id="searchSummary">Loading products...</p></div><a class="view" href="/">Back to catalogue &rarr;</a></div>
+<div id="searchGrid" class="grid"></div>
+<div id="searchEmpty" class="sres-none" hidden>No matching products. <a href="/#quote" class="sres-cta">Request a quote &rarr;</a></div>
+</div></section></main>
+{footer()}
+<script>
+(function(){{
+var params=new URLSearchParams(location.search),query=(params.get('q')||'').trim(),grid=document.getElementById('searchGrid'),summary=document.getElementById('searchSummary'),empty=document.getElementById('searchEmpty');
+function esc(s){{return String(s==null?'':s).replace(/[&<>\"]/g,function(c){{return{{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}}[c]}})}}
+function toks(q){{return q.toLowerCase().replace(/[^a-z0-9]+/g,' ').split(' ').filter(function(t){{return t.length>0}}).slice(0,6)}}
+function render(data){{var cats=data.cats||{{}},rows=data.p||[],ts=toks(query),hits=[];for(var i=0;i<rows.length;i++){{var r=rows[i],h=(r[1]+' '+(cats[r[2]]||r[2]||'')+' '+(r[2]||'').replace(/-/g,' ')).toLowerCase(),ok=1;for(var j=0;j<ts.length;j++){{if(h.indexOf(ts[j])<0){{ok=0;break}}}}if(ok)hits.push(r)}}if(!query||!ts.length){{summary.textContent='Enter a product name, size or finish in the search box.';empty.hidden=false;return}}summary.textContent=hits.length+' matching product'+(hits.length===1?'':'s')+' for “'+query+'”';if(!hits.length){{empty.hidden=false;return}}grid.innerHTML=hits.map(function(r){{return '<a href="/products/'+encodeURIComponent(r[0])+'.html" class="pc"><div class="pc-img"><img src="/images/'+encodeURIComponent(r[0])+'.jpg" alt="" width="600" height="600" loading="lazy"><span class="badge">'+esc(cats[r[2]]||r[2]||'')+'</span></div><div class="pc-body"><h3>'+esc(r[1])+'</h3><div class="price-row"><span class="price">View product</span><span class="moq">'+esc(cats[r[2]]||r[2]||'')+'</span></div></div></a>'}}).join('')}}
+fetch('/search-index.json').then(function(r){{if(!r.ok)throw 0;return r.json()}}).then(render).catch(function(){{summary.textContent='Search is unavailable right now.';empty.hidden=false}});
+}})();
+</script>
+</body></html>"""
+
+
 PRIVACY_UPDATED = "9 December 2026"  # date the notice wording last changed (commit 96f0de67); bump only when the text changes
 
 
@@ -896,6 +926,9 @@ def main():
     # search-index.json - only fetched when a visitor opens the header search
     with open(os.path.join(BASE, "search-index.json"), "w", encoding="utf-8") as f:
         f.write(search_index())
+    # search.html - full product grid for the header search's "Showing all matches" link
+    with open(os.path.join(BASE, "search.html"), "w", encoding="utf-8") as f:
+        f.write(search_results_html())
     # sitemap.xml
     urls = [f"<url><loc>{URL}</loc><priority>1.0</priority><changefreq>daily</changefreq></url>"]
     for c in CATEGORIES:

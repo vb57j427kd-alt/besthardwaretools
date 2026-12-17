@@ -316,6 +316,8 @@ body:has(.modal.open) .wa-fab{display:none}
 .sres-all:hover,.sres-all:focus{border-color:var(--accent);background:#fff}
 .sres-sticky{position:sticky;bottom:0;background:#fff;padding:8px 10px 2px;margin-top:0}
 .sres-sticky span{display:block;margin-top:7px;font-size:.74rem;color:var(--t3)}
+.sres-more-link{color:var(--accent);font-weight:600;text-decoration:none}
+.sres-more-link:hover{text-decoration:underline}
 .sres-none{padding:10px 10px 6px}
 .sres-none b{display:block;font-size:.88rem;color:var(--ink);margin-bottom:5px}
 .sres-none p{font-size:.8rem;color:var(--t2);margin:0 0 8px}
