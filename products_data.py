@@ -19961,5 +19961,305 @@ PRODUCTS = [
             "dual-action-car-polisher-700w"
         ],
     },
+    {
+        "slug": "6-piece-thin-combination-wrench-set",
+        "cat": "hardware",
+        "name": "6-Piece Thin Combination Wrench Set",
+        "badge": "New",
+        "price": "$1.94 - $2.90 /set",
+        "moq": "MOQ 3 sets",
+        "img": "/images/6-piece-thin-combination-wrench-set.jpg",
+        "src": "https://detail.1688.com/offer/825527677289.html",
+        "desc": "This six-piece thin combination wrench set covers 6, 8, 10, 12, 13 and 14 mm sizes in one compact holder. Each wrench combines an open end with a ring end, giving a buyer two common fastening approaches without carrying a full-size case. The slim profile is suited to narrow clearances around furniture fittings, light machinery and general maintenance work. A high-carbon steel body and zinc-plated surface are stated for the set, supporting a practical balance of strength and corrosion resistance. The holder keeps the sizes together for storage and transport, while the clearly separated openings make selection quick at the bench. With a listed set weight of 0.24 kg and a holder size of 22 by 21 cm, it is a small maintenance set for hardware distributors, repair kits and workshop replenishment. Supplied as one six-piece set.",
+        "specs": [
+            ["Pieces", "6 Wrenches"],
+            ["Sizes", "6 / 8 / 10 / 12 / 13 / 14 mm"],
+            ["Wrench Type", "Thin Combination Wrench"],
+            ["Material", "High-Carbon Steel"],
+            ["Finish", "Zinc Plated"],
+            ["Set Weight", "0.24 kg"]
+        ],
+        "points": [
+            "Six slim combination wrenches cover 6 to 14 mm sizes",
+            "Open and ring ends support common fastening tasks",
+            "Zinc-plated high-carbon steel body suits workshop storage",
+            "Compact holder keeps the set together for transport"
+        ],
+        "related": [
+            "24-piece-household-repair-tool-kit",
+            "stainless-steel-soft-close-hinge",
+            "brass-swivel-furniture-caster"
+        ],
+    },
+    {
+        "slug": "24-piece-household-repair-tool-kit",
+        "cat": "hardware",
+        "name": "24-Piece Household Repair Tool Kit",
+        "badge": "Hot",
+        "price": "$2.03 - $3.04 /kit",
+        "moq": "MOQ 1 kit",
+        "img": "/images/24-piece-household-repair-tool-kit.jpg",
+        "src": "https://detail.1688.com/offer/872034981481.html",
+        "desc": "This 24-piece household repair tool kit brings everyday measuring, gripping, driving and light electrical checking tools into one compact case. The listed contents include a 2 m tape measure, a set of inner hex keys, electrical tape, 6 inch pliers, a 100–500 V tester and a multi-bit screwdriver arrangement. The case format keeps the components in one place for home maintenance, furniture assembly, vehicle carry or a small service drawer. The product information identifies several bit groups, including Phillips, slotted and hex profiles, plus a dedicated handle and driver pieces. Buyers can offer the kit as a practical starter assortment for household repair or as a compact replenishment item for hardware distribution. The source lists a 24-piece configuration and a 200 by 45 by 140 mm case size. Supplied as one kit.",
+        "specs": [
+            ["Pieces", "24 Pieces"],
+            ["Tape Measure", "2 m"],
+            ["Tester", "100 - 500 V"],
+            ["Pliers", "6 inch"],
+            ["Hex Keys", "1.5 - 4.5 mm"],
+            ["Case Size", "200 x 45 x 140 mm"]
+        ],
+        "points": [
+            "24-piece assortment covers common household repair tasks",
+            "Includes 2 m tape measure, pliers, tester and driver tools",
+            "Compact case keeps small components organized",
+            "Suitable for home maintenance, vehicle carry and DIY kits"
+        ],
+        "related": [
+            "6-piece-thin-combination-wrench-set",
+            "stainless-steel-soft-close-hinge",
+            "combination-cabinet-cam-lock"
+        ],
+    },
+    {
+        "slug": "46-piece-socket-ratchet-tool-set",
+        "cat": "hand-tools",
+        "name": "46-Piece Socket and Ratchet Tool Set",
+        "badge": "Bestseller",
+        "price": "$1.18 - $1.77 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/46-piece-socket-ratchet-tool-set.jpg",
+        "src": "https://detail.1688.com/offer/1051293123524.html",
+        "desc": "This 46-piece socket and ratchet tool set combines a compact 1/4 inch drive layout with sockets, bits, extensions and a ratchet handle in a fitted case. The source describes a chrome vanadium steel construction with forged and polished components, plus a 72-tooth quick-release ratchet arrangement for small fastening work. The assortment is positioned for vehicle maintenance, household assembly and general repair where a compact drive size is useful. A case measuring 24 by 13.5 by 4 cm keeps the set easy to store in a drawer, service bag or vehicle compartment. The listed set weight is 0.96 kg. With multiple socket and bit profiles in one case, distributors can present it as a practical starter set for repair counters and mobile maintenance kits. Supplied as one 46-piece set.",
+        "specs": [
+            ["Pieces", "46 Pieces"],
+            ["Drive", "1/4 inch"],
+            ["Ratchet", "72-Tooth Quick-Release"],
+            ["Material", "Chrome Vanadium Steel"],
+            ["Case Size", "24 x 13.5 x 4 cm"],
+            ["Set Weight", "0.96 kg"]
+        ],
+        "points": [
+            "46-piece 1/4 inch drive assortment fits compact repair work",
+            "72-tooth ratchet supports fine movement in limited clearance",
+            "Chrome vanadium steel components are forged and polished",
+            "Fitted case stores sockets, bits and extensions together"
+        ],
+        "related": [
+            "57-piece-socket-ratchet-tool-set",
+            "24-in-1-ratchet-screwdriver-kit",
+            "64-piece-socket-and-ratchet-set"
+        ],
+    },
+    {
+        "slug": "57-piece-socket-ratchet-tool-set",
+        "cat": "hand-tools",
+        "name": "57-Piece 1/4 Inch Socket and Bit Set",
+        "badge": "New",
+        "price": "$4.28 - $6.42 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/57-piece-socket-ratchet-tool-set.jpg",
+        "src": "https://detail.1688.com/offer/826271175795.html",
+        "desc": "This 57-piece 1/4 inch socket and bit set groups a ratchet handle, socket range, extension pieces, driver handle and multiple screwdriver bit profiles in a two-sided case. The source lists 30 bits, 12 metric 1/4 inch sockets from 4 to 14 mm, 11 imperial sockets from 5/32 to 9/16 inch and a 1/4 inch ratchet. A 100 mm extension and a hex-to-square adapter extend the set for common workshop fastening tasks. The case is listed at 200 by 125 by 45 mm with a set weight of 0.91 kg, making it suitable for vehicle carry, household repair and compact service storage. The mixed metric and imperial layout gives distributors a broad everyday assortment in one package. Supplied as one 57-piece set.",
+        "specs": [
+            ["Pieces", "57 Pieces"],
+            ["Drive", "1/4 inch"],
+            ["Metric Sockets", "4 - 14 mm"],
+            ["Imperial Sockets", "5/32 - 9/16 inch"],
+            ["Extension", "100 mm"],
+            ["Case Size", "200 x 125 x 45 mm"]
+        ],
+        "points": [
+            "57-piece set combines bits, sockets, ratchet and extensions",
+            "Metric and imperial sockets support mixed fastening requirements",
+            "100 mm extension reaches recessed fasteners",
+            "Two-sided case keeps the assortment compact and portable"
+        ],
+        "related": [
+            "46-piece-socket-ratchet-tool-set",
+            "24-in-1-ratchet-screwdriver-kit",
+            "17-piece-through-hole-ratchet-socket-set"
+        ],
+    },
+    {
+        "slug": "24-in-1-ratchet-screwdriver-kit",
+        "cat": "hand-tools",
+        "name": "24-in-1 Ratchet Screwdriver Kit",
+        "badge": "Hot",
+        "price": "$1.69 - $2.54 /kit",
+        "moq": "MOQ 1 kit",
+        "img": "/images/24-in-1-ratchet-screwdriver-kit.jpg",
+        "src": "https://detail.1688.com/offer/980192131819.html",
+        "desc": "This 24-in-1 ratchet screwdriver kit places a compact ratchet handle, driver bits and socket pieces in a clear storage case. The source title identifies a multi-purpose household repair combination, while the product image shows Phillips, slotted, hex and other common bit profiles arranged for quick selection. A small case keeps the kit easy to carry in a drawer, tool bag or service vehicle, making it suited to furniture assembly, appliance work and general DIY maintenance. The ratchet format lets the operator change direction without lifting the tool after each turn, while the mixed bit arrangement supports a variety of everyday fasteners. The kit is offered as a small, easy-to-merchandise accessory for hardware counters and repair assortments. Supplied as one 24-in-1 kit.",
+        "specs": [
+            ["Configuration", "24-in-1"],
+            ["Drive Type", "Ratchet Handle"],
+            ["Bit Profiles", "Phillips / Slotted / Hex"],
+            ["Storage", "Clear Plastic Case"],
+            ["Application", "Household Repair"],
+            ["Unit", "1 Kit"]
+        ],
+        "points": [
+            "24-in-1 assortment covers common household fastening profiles",
+            "Ratchet handle supports forward and reverse operation",
+            "Clear case keeps bits and sockets easy to identify",
+            "Compact format suits drawers, tool bags and service vehicles"
+        ],
+        "related": [
+            "46-piece-socket-ratchet-tool-set",
+            "57-piece-socket-ratchet-tool-set",
+            "38-in-1-ratchet-screwdriver-set"
+        ],
+    },
+    {
+        "slug": "10-piece-micro-hss-drill-bit-set",
+        "cat": "power-tools",
+        "name": "10-Piece Micro HSS Twist Drill Bit Set",
+        "badge": "New",
+        "price": "$0.17 - $0.25 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/10-piece-micro-hss-drill-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/813837895886.html",
+        "desc": "This micro HSS twist drill bit set is supplied in a small ten-piece pack for fine drilling work. The source identifies high-speed steel construction, straight shanks and a 0.5 to 3.2 mm micro-size range, with spiral flutes designed to clear chips during drilling. The compact format is suited to model work, electronic repair, jewelry work and other detailed tasks where small diameters are needed. The straight-shank design is intended for hand-held electric tools and small rotary equipment, while the separate pack format makes size replenishment simple for workshops and distributors. The source also describes mixed-size options, but this listing follows the ten-piece pack configuration shown in the selected SKU. Supplied as one ten-piece set for small-diameter drilling applications.",
+        "specs": [
+            ["Pieces", "10 Drill Bits"],
+            ["Material", "High-Speed Steel"],
+            ["Diameter Range", "0.5 - 3.2 mm"],
+            ["Shank", "Straight Shank"],
+            ["Flute", "Spiral Flute"],
+            ["Application", "Fine Drilling"]
+        ],
+        "points": [
+            "Ten-piece micro drill set covers 0.5 to 3.2 mm sizes",
+            "High-speed steel suits fine drilling and small tool work",
+            "Straight shanks fit hand-held and small rotary tools",
+            "Compact pack supports model, electronic and jewelry work"
+        ],
+        "related": [
+            "25-piece-cobalt-twist-drill-bit-set",
+            "9-piece-hex-shank-adapter-set",
+            "8-piece-four-flute-wood-drill-bit-set"
+        ],
+    },
+    {
+        "slug": "25-piece-cobalt-twist-drill-bit-set",
+        "cat": "power-tools",
+        "name": "25-Piece Cobalt Twist Drill Bit Set",
+        "badge": "Bestseller",
+        "price": "$3.94 - $5.92 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/25-piece-cobalt-twist-drill-bit-set.jpg",
+        "src": "https://detail.1688.com/offer/652189415640.html",
+        "desc": "This 25-piece twist drill bit set is supplied in a metal case for organized storage and workshop use. The source describes a hard alloy construction, multiple size configurations and a 1.11 kg set weight, with the selected pack presented as a 25-piece arrangement. The bits are intended for hand drills and bench drills in drilling work on metal and other common materials. A hinged red case keeps the set together between jobs and provides a compact format for service benches, maintenance teams and tool distributors. The source lists several package options, so this listing follows the 25-piece configuration associated with the selected SKU rather than combining the other variants. Supplied as one 25-piece set for general drilling and maintenance applications.",
+        "specs": [
+            ["Pieces", "25 Drill Bits"],
+            ["Material", "Hard Alloy"],
+            ["Case", "Metal Case"],
+            ["Set Weight", "1.11 kg"],
+            ["Tool Fit", "Hand Drill / Bench Drill"],
+            ["Unit", "1 Set"]
+        ],
+        "points": [
+            "25-piece assortment provides multiple drilling sizes in one case",
+            "Hard alloy construction suits workshop drilling tasks",
+            "Metal case keeps bits organized between jobs",
+            "Fits hand drills and bench drills for maintenance work"
+        ],
+        "related": [
+            "10-piece-micro-hss-drill-bit-set",
+            "9-piece-hex-shank-adapter-set",
+            "100-piece-drill-and-hole-saw-set"
+        ],
+    },
+    {
+        "slug": "9-piece-hex-shank-adapter-set",
+        "cat": "power-tools",
+        "name": "9-Piece Hex Shank Socket Adapter Set",
+        "badge": "Hot",
+        "price": "$0.06 - $0.09 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/9-piece-hex-shank-adapter-set.jpg",
+        "src": "https://detail.1688.com/offer/895446663520.html",
+        "desc": "This compact hex shank adapter set provides a selection of socket and bit adapters for electric tools and hand drivers. The source listing offers 9-piece and 14-piece configurations, and the selected product is the 9-piece option. The black adapter body uses a hex shank format for quick fitting in a compatible chuck, while the socket end is shaped for common nut-driving tasks. The small set is suited to furniture assembly, workshop maintenance, vehicle repair and DIY jobs where a drill or driver needs to use socket accessories. A compact storage format makes it easy to merchandise as a low-cost accessory or include in a broader power-tool accessory range. Supplied as one 9-piece adapter set.",
+        "specs": [
+            ["Pieces", "9 Adapters"],
+            ["Shank", "Hex Shank"],
+            ["Accessory Type", "Socket Adapter"],
+            ["Tool Fit", "Electric Tool / Hand Driver"],
+            ["Color", "Black"],
+            ["Unit", "1 Set"]
+        ],
+        "points": [
+            "Nine-piece adapter assortment extends drill and driver use",
+            "Hex shank format supports quick chuck installation",
+            "Socket ends suit common nut-driving accessories",
+            "Compact accessory set fits repair and assembly kits"
+        ],
+        "related": [
+            "10-piece-micro-hss-drill-bit-set",
+            "25-piece-cobalt-twist-drill-bit-set",
+            "21-piece-magnetic-socket-bit-set"
+        ],
+    },
+    {
+        "slug": "pu-air-tube-fitting-kit",
+        "cat": "pneumatic-tools",
+        "name": "PU Air Tube and Fitting Kit",
+        "badge": "New",
+        "price": "$2.25 - $3.38 /kit",
+        "moq": "MOQ 5 kits",
+        "img": "/images/pu-air-tube-fitting-kit.jpg",
+        "src": "https://detail.1688.com/offer/562286208083.html",
+        "desc": "This pneumatic connection kit combines a coiled PU air tube with quick fittings and a blow gun for compressed-air work. The source lists a 5 by 8 PU tube option and a 6 by 4 PU tube option, allowing buyers to select the tube size that matches their air setup. The kit format brings the hose and connection pieces together for workshop cleaning, bench maintenance and general pneumatic tool service. Quick-connect fittings support faster connection changes, while the coiled tube layout helps keep the work area more manageable than a loose straight hose. The selection is suited to hardware distributors, repair shops and maintenance kits that need a basic air-line accessory assortment. Supplied as one kit, with the selected tube configuration confirmed at order.",
+        "specs": [
+            ["Tube Material", "PU"],
+            ["Tube Option", "5 x 8 or 6 x 4"],
+            ["Fittings", "Quick-Connect Fittings"],
+            ["Included Tool", "Blow Gun"],
+            ["Application", "Compressed Air"],
+            ["MOQ", "5 Kits"]
+        ],
+        "points": [
+            "Coiled PU tube and fittings form a compact air-line kit",
+            "Two tube size options support different pneumatic setups",
+            "Quick-connect fittings simplify workshop connection changes",
+            "Includes a blow gun for general compressed-air cleaning"
+        ],
+        "related": [
+            "air-chisel-accessory-set",
+            "pu-air-tube-8x5-50m",
+            "c-type-air-coupler-pair"
+        ],
+    },
+    {
+        "slug": "air-chisel-accessory-set",
+        "cat": "pneumatic-tools",
+        "name": "4-Piece Pneumatic Chisel Accessory Set",
+        "badge": "Bestseller",
+        "price": "$5.47 - $8.20 /set",
+        "moq": "MOQ 1 set",
+        "img": "/images/air-chisel-accessory-set.jpg",
+        "src": "https://detail.1688.com/offer/558664900108.html",
+        "desc": "This four-piece pneumatic chisel accessory set combines three metal chisel heads with a spring for air-tool maintenance and replacement. The source image identifies a 177 mm chisel, a 100 mm chisel, an 80 mm flat chisel and a spring, giving buyers a compact group of replacement pieces for compatible air chisels and related pneumatic tools. The mixed profiles support different contact shapes during repair, cleaning and light material-removal work, while the set format simplifies spare-parts purchasing compared with sourcing each component separately. The metal parts are presented on a plain product background for easy catalog use. Distributors can position the set as a replenishment accessory for pneumatic-tool service counters and repair workshops. Supplied as one four-piece accessory set.",
+        "specs": [
+            ["Pieces", "4 Pieces"],
+            ["Long Chisel", "177 mm"],
+            ["Medium Chisel", "100 mm"],
+            ["Flat Chisel", "80 mm"],
+            ["Spring", "1 Included"],
+            ["Application", "Pneumatic Chisel Accessory"]
+        ],
+        "points": [
+            "Four-piece accessory group includes three chisel profiles and a spring",
+            "177, 100 and 80 mm pieces cover replacement requirements",
+            "Set format simplifies pneumatic-tool service replenishment",
+            "Suitable for repair workshops and service counters"
+        ],
+        "related": [
+            "pu-air-tube-fitting-kit",
+            "adjustable-air-blow-gun-extended-nozzle",
+            "c-type-air-coupler-pair"
+        ],
+    },
 ]
 RELATED_INDEX = {p["slug"]: p for p in PRODUCTS}
